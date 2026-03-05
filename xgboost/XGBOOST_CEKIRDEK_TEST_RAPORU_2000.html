@@ -1,0 +1,217 @@
+
+    <html>
+    <head>
+        <title>XGBoost Çekirdek Test Raporu</title>
+        <style>
+            body { font-family: Arial, sans-serif; background-color: #f4f4f4; margin: 20px; }
+            h1 { text-align: center; color: #333; }
+            h2 { color: #555; border-bottom: 2px solid #ccc; padding-bottom: 5px; }
+            h3 { color: #666; margin-top: 30px; }
+            .container { width: 90%; margin: auto; background-color: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+            table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+            th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+            th { background-color: #f0f0f0; }
+            tr:nth-child(even) { background-color: #f9f9f9; }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>XGBoost Çekirdek Test Raporu</h1>
+            <p><strong>Rapor Tarihi:</strong> 2025-12-21 16:58:13</p>
+            <p><strong>Çekirdek Boyutu:</strong> 2000 araç (Bu araçlar kullanıcının baktığı ama ALMAYACAĞI araçlar - sadece referans)</p>
+            
+            <h2>Test Edilen 2000 Aracın Model Tahmin Skorlarına Göre Sıralaması</h2>
+            <p>Çekirdek 2000 araca eklendiğinde model tahmin doğruluğuna göre sıralama (en iyi tahmin edilen 20 araç gösteriliyor):</p>
+            <table>
+                <tr>
+                    <th>Sıra</th>
+                    <th>Test Edilen Araç ID</th>
+                    <th>Tahmin Skoru</th>
+                    <th>Araç Bilgisi</th>
+                    </tr>
+    
+                <tr>
+                    <td>1</td>
+                    <td>2621</td>
+                    <td>-0.4898</td>
+                    <td>Mazda Mazda6 (Yıl: 2022)</td>
+                </tr>
+        
+                <tr>
+                    <td>2</td>
+                    <td>3261</td>
+                    <td>-0.6698</td>
+                    <td>Kia Telluride (Yıl: 2016)</td>
+                </tr>
+        
+                <tr>
+                    <td>3</td>
+                    <td>3936</td>
+                    <td>-1.9324</td>
+                    <td>Dodge Durango (Yıl: 2015)</td>
+                </tr>
+        
+                <tr>
+                    <td>4</td>
+                    <td>3495</td>
+                    <td>-3.4989</td>
+                    <td>Kia Telluride (Yıl: 2014)</td>
+                </tr>
+        
+                <tr>
+                    <td>5</td>
+                    <td>3273</td>
+                    <td>-3.5579</td>
+                    <td>Chevrolet Tahoe (Yıl: 2017)</td>
+                </tr>
+        
+                <tr>
+                    <td>6</td>
+                    <td>3128</td>
+                    <td>-4.7904</td>
+                    <td>GMC Acadia (Yıl: 2019)</td>
+                </tr>
+        
+                <tr>
+                    <td>7</td>
+                    <td>2080</td>
+                    <td>-5.9289</td>
+                    <td>Chevrolet Malibu (Yıl: 2014)</td>
+                </tr>
+        
+                <tr>
+                    <td>8</td>
+                    <td>3595</td>
+                    <td>-6.0863</td>
+                    <td>Ram 3500 (Yıl: 2017)</td>
+                </tr>
+        
+                <tr>
+                    <td>9</td>
+                    <td>3482</td>
+                    <td>-7.7905</td>
+                    <td>Tesla Model S (Yıl: 2014)</td>
+                </tr>
+        
+                <tr>
+                    <td>10</td>
+                    <td>2804</td>
+                    <td>-7.9316</td>
+                    <td>Audi R8 (Yıl: 2017)</td>
+                </tr>
+        
+                <tr>
+                    <td>11</td>
+                    <td>2687</td>
+                    <td>-11.0067</td>
+                    <td>Volkswagen Tiguan (Yıl: 2017)</td>
+                </tr>
+        
+                <tr>
+                    <td>12</td>
+                    <td>3944</td>
+                    <td>-11.2444</td>
+                    <td>Mercedes-Benz E-Class (Yıl: 2021)</td>
+                </tr>
+        
+                <tr>
+                    <td>13</td>
+                    <td>3371</td>
+                    <td>-11.8531</td>
+                    <td>Toyota RAV4 (Yıl: 2017)</td>
+                </tr>
+        
+                <tr>
+                    <td>14</td>
+                    <td>2065</td>
+                    <td>-12.4822</td>
+                    <td>Volkswagen Tiguan (Yıl: 2016)</td>
+                </tr>
+        
+                <tr>
+                    <td>15</td>
+                    <td>2449</td>
+                    <td>-17.0117</td>
+                    <td>Porsche Macan (Yıl: 2015)</td>
+                </tr>
+        
+                <tr>
+                    <td>16</td>
+                    <td>2418</td>
+                    <td>-17.4482</td>
+                    <td>Lexus IS (Yıl: 2016)</td>
+                </tr>
+        
+                <tr>
+                    <td>17</td>
+                    <td>3993</td>
+                    <td>-18.0921</td>
+                    <td>Chevrolet Malibu (Yıl: 2019)</td>
+                </tr>
+        
+                <tr>
+                    <td>18</td>
+                    <td>2731</td>
+                    <td>-18.6775</td>
+                    <td>Hyundai Tucson (Yıl: 2019)</td>
+                </tr>
+        
+                <tr>
+                    <td>19</td>
+                    <td>2874</td>
+                    <td>-19.8972</td>
+                    <td>Acura Integra (Yıl: 2017)</td>
+                </tr>
+        
+                <tr>
+                    <td>20</td>
+                    <td>2240</td>
+                    <td>-19.9762</td>
+                    <td>Mercedes-Benz E-Class (Yıl: 2017)</td>
+                </tr>
+        
+            </table>
+            
+            <h3>Model Açıklaması</h3>
+            <p>
+                Bu rapor, araç fiyat tahmini için XGBoost modeli kullanılarak oluşturulmuştur.
+                XGBoost yöntemi, rastgele orman gibi tüm detayları değerlendirmek için kullanılan
+                gelişmiş bir gradient boosting yöntemidir. Çekirdek grup içindeki her araç için,
+                diğer çekirdek araçları kullanarak model eğitilmiş ve her aracın tahmin doğruluğu
+                hesaplanmıştır.
+            </p>
+            
+            <h3>Tahmin Skoru Hesaplama Detayları</h3>
+            <p>
+                Her araç için tahmin skoru, modelin o aracın fiyatını ne kadar doğru tahmin edebildiğine göre hesaplanır:
+            </p>
+            <ol>
+                <li><strong>Model Eğitimi:</strong>
+                    <ul>
+                        <li>Her araç için, diğer çekirdek araçları kullanılarak bir XGBoost modeli eğitilir.</li>
+                        <li>Hedef araç eğitim verisinden çıkarılır (leave-one-out yaklaşımı).</li>
+                    </ul>
+                </li>
+                <li><strong>Fiyat Tahmini:</strong>
+                    <ul>
+                        <li>Eğitilen model kullanılarak hedef aracın fiyatı tahmin edilir.</li>
+                        <li>Gerçek fiyat ile tahmin edilen fiyat arasındaki mutlak hata hesaplanır.</li>
+                        <li>Formül: Tahmin_Hatası = |Gerçek_Fiyat - Tahmin_Edilen_Fiyat|</li>
+                    </ul>
+                </li>
+                <li><strong>Skor Hesaplama:</strong>
+                    <ul>
+                        <li>Düşük hata = yüksek skor (daha iyi tahmin edilen araçlar daha üstte)</li>
+                        <li>Skor = -Tahmin_Hatası (negatif hata: küçükten büyüğe sıralama için)</li>
+                        <li>En yüksek skorlu araçlar = En iyi tahmin edilen araçlar</li>
+                    </ul>
+                </li>
+            </ol>
+            <p>
+                <strong>Sıralama Mantığı:</strong> Araçlar tahmin doğruluğuna göre sıralanır. 
+                En iyi tahmin edilen araçlar (en düşük hata) en üstte, en kötü tahmin edilen araçlar (en yüksek hata) en altta yer alır.
+            </p>
+        </div>
+    </body>
+    </html>
+    

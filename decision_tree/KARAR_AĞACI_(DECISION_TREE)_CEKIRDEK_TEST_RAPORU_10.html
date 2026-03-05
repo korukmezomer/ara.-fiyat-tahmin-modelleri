@@ -1,0 +1,146 @@
+
+    <html>
+    <head>
+        <title>Karar Ağacı (Decision Tree) Çekirdek Test Raporu</title>
+        <style>
+            body { font-family: Arial, sans-serif; background-color: #f4f4f4; margin: 20px; }
+            h1 { text-align: center; color: #333; }
+            h2 { color: #555; border-bottom: 2px solid #ccc; padding-bottom: 5px; }
+            h3 { color: #666; margin-top: 30px; }
+            .container { width: 90%; margin: auto; background-color: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+            table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+            th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+            th { background-color: #f0f0f0; }
+            tr:nth-child(even) { background-color: #f9f9f9; }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>Karar Ağacı (Decision Tree) Çekirdek Test Raporu</h1>
+            <p><strong>Rapor Tarihi:</strong> 2025-12-21 16:30:02</p>
+            <p><strong>Çekirdek Boyutu:</strong> 10 araç (Bu araçlar kullanıcının baktığı ama ALMAYACAĞI araçlar - sadece referans)</p>
+            
+            <h2>Test Edilen 10 Aracın Model Tahmin Skorlarına Göre Sıralaması</h2>
+            <p>Çekirdek 10 araca eklendiğinde model tahmin doğruluğuna göre sıralama (en iyi tahmin edilen 10 araç gösteriliyor):</p>
+            <table>
+                <tr>
+                    <th>Sıra</th>
+                    <th>Test Edilen Araç ID</th>
+                    <th>Tahmin Skoru</th>
+                    <th>Araç Bilgisi</th>
+                </tr>
+    
+                <tr>
+                    <td>1</td>
+                    <td>12</td>
+                    <td>-1076.79500000</td>
+                    <td>Land Rover Range Rover (Yıl: 2014)</td>
+                </tr>
+        
+                <tr>
+                    <td>2</td>
+                    <td>11</td>
+                    <td>-1783.77500000</td>
+                    <td>Cadillac XT5 (Yıl: 2014)</td>
+                </tr>
+        
+                <tr>
+                    <td>3</td>
+                    <td>15</td>
+                    <td>-2062.35500000</td>
+                    <td>Audi Q5 (Yıl: 2017)</td>
+                </tr>
+        
+                <tr>
+                    <td>4</td>
+                    <td>19</td>
+                    <td>-2255.98500000</td>
+                    <td>Ram 3500 (Yıl: 2020)</td>
+                </tr>
+        
+                <tr>
+                    <td>5</td>
+                    <td>18</td>
+                    <td>-6994.51500000</td>
+                    <td>Tesla Model 3 (Yıl: 2015)</td>
+                </tr>
+        
+                <tr>
+                    <td>6</td>
+                    <td>10</td>
+                    <td>-7645.96500000</td>
+                    <td>GMC Yukon (Yıl: 2016)</td>
+                </tr>
+        
+                <tr>
+                    <td>7</td>
+                    <td>17</td>
+                    <td>-9070.88500000</td>
+                    <td>Ram 2500 (Yıl: 2015)</td>
+                </tr>
+        
+                <tr>
+                    <td>8</td>
+                    <td>16</td>
+                    <td>-12880.74500000</td>
+                    <td>Chevrolet Silverado (Yıl: 2014)</td>
+                </tr>
+        
+                <tr>
+                    <td>9</td>
+                    <td>14</td>
+                    <td>-18178.44500000</td>
+                    <td>Toyota Camry (Yıl: 2014)</td>
+                </tr>
+        
+                <tr>
+                    <td>10</td>
+                    <td>13</td>
+                    <td>-24240.99500000</td>
+                    <td>Volvo S60 (Yıl: 2022)</td>
+                </tr>
+        
+            </table>
+            
+            <h3>Model Açıklaması</h3>
+            <p>
+                Bu rapor, araç fiyat tahmini için Karar Ağaçları modeli kullanılarak oluşturulmuştur.
+                Veri ağaçları oluşturarak öncelikli işlemleri ve ilişkileri belirlemek için kullanılır.
+                Çekirdek grup içindeki her araç için, diğer çekirdek araçları kullanarak model eğitilmiş
+                ve her aracın tahmin doğruluğu hesaplanmıştır.
+            </p>
+            
+            <h3>Tahmin Skoru Hesaplama Detayları</h3>
+            <p>
+                Her araç için tahmin skoru, modelin o aracın fiyatını ne kadar doğru tahmin edebildiğine göre hesaplanır:
+            </p>
+            <ol>
+                <li><strong>Model Eğitimi:</strong>
+                    <ul>
+                        <li>Her araç için, diğer çekirdek araçları kullanılarak bir Karar Ağacı modeli eğitilir.</li>
+                        <li>Hedef araç eğitim verisinden çıkarılır (leave-one-out yaklaşımı).</li>
+                    </ul>
+                </li>
+                <li><strong>Fiyat Tahmini:</strong>
+                    <ul>
+                        <li>Eğitilen model kullanılarak hedef aracın fiyatı tahmin edilir.</li>
+                        <li>Gerçek fiyat ile tahmin edilen fiyat arasındaki mutlak hata hesaplanır.</li>
+                        <li>Formül: Tahmin_Hatası = |Gerçek_Fiyat - Tahmin_Edilen_Fiyat|</li>
+                    </ul>
+                </li>
+                <li><strong>Skor Hesaplama:</strong>
+                    <ul>
+                        <li>Düşük hata = yüksek skor (daha iyi tahmin edilen araçlar daha üstte)</li>
+                        <li>Skor = -Tahmin_Hatası (negatif hata: küçükten büyüğe sıralama için)</li>
+                        <li>En yüksek skorlu araçlar = En iyi tahmin edilen araçlar</li>
+                    </ul>
+                </li>
+            </ol>
+            <p>
+                <strong>Sıralama Mantığı:</strong> Araçlar tahmin doğruluğuna göre sıralanır. 
+                En iyi tahmin edilen araçlar (en düşük hata) en üstte, en kötü tahmin edilen araçlar (en yüksek hata) en altta yer alır.
+            </p>
+        </div>
+    </body>
+    </html>
+    

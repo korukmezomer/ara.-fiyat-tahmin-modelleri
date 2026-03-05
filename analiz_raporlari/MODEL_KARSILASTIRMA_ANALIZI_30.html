@@ -1,0 +1,702 @@
+
+    <html>
+    <head>
+        <title>Model Karşılaştırma Analizi - Çekirdek Boyut: 30</title>
+        <style>
+            body { font-family: Arial, sans-serif; background-color: #f4f4f4; margin: 20px; }
+            h1 { text-align: center; color: #333; }
+            h2 { color: #555; border-bottom: 2px solid #ccc; padding-bottom: 5px; margin-top: 30px; }
+            h3 { color: #666; margin-top: 20px; }
+            .container { width: 95%; margin: auto; background-color: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+            table { width: 100%; border-collapse: collapse; margin-top: 20px; font-size: 12px; }
+            th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+            th { background-color: #4CAF50; color: white; font-weight: bold; }
+            tr:nth-child(even) { background-color: #f9f9f9; }
+            tr:hover { background-color: #f5f5f5; }
+            .top-vehicle { background-color: #e8f5e9; padding: 15px; margin: 10px 0; border-left: 4px solid #4CAF50; }
+            .missing { color: #d32f2f; font-weight: bold; }
+            .summary-box { background-color: #e3f2fd; padding: 15px; margin: 20px 0; border-radius: 5px; }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>Model Karşılaştırma Analizi</h1>
+            <p><strong>Rapor Tarihi:</strong> 2025-12-21 16:35:34</p>
+            <p><strong>Çekirdek Grup Boyutu:</strong> 30</p>
+            
+            <h2>📊 Her Modelin 1. Sıradaki Aracı</h2>
+    
+            <div class="top-vehicle">
+                <h3>Malatya Merkezilik</h3>
+                <p><strong>Araç ID:</strong> 35</p>
+                <p><strong>Merkezilik Skoru:</strong> 34.3794</p>
+                <p><strong>Araç Bilgisi:</strong> Chevrolet Equinox (Yıl: 2018)</p>
+            </div>
+            
+            <div class="top-vehicle">
+                <h3>Karar Ağacı</h3>
+                <p><strong>Araç ID:</strong> 42</p>
+                <p><strong>Merkezilik Skoru:</strong> -66.8380</p>
+                <p><strong>Araç Bilgisi:</strong> Chevrolet Malibu (Yıl: 2018)</p>
+            </div>
+            
+            <div class="top-vehicle">
+                <h3>Rastgele Orman</h3>
+                <p><strong>Araç ID:</strong> 53</p>
+                <p><strong>Merkezilik Skoru:</strong> -159.7669</p>
+                <p><strong>Araç Bilgisi:</strong> Jeep Cherokee (Yıl: 2020)</p>
+            </div>
+            
+            <div class="top-vehicle">
+                <h3>Doğrusal Regresyon</h3>
+                <p><strong>Araç ID:</strong> 40</p>
+                <p><strong>Merkezilik Skoru:</strong> -570.9323</p>
+                <p><strong>Araç Bilgisi:</strong> Mazda Mazda6 (Yıl: 2016)</p>
+            </div>
+            
+            <div class="top-vehicle">
+                <h3>XGBoost</h3>
+                <p><strong>Araç ID:</strong> 44</p>
+                <p><strong>Merkezilik Skoru:</strong> -1301.6217</p>
+                <p><strong>Araç Bilgisi:</strong> Porsche Panamera (Yıl: 2012)</p>
+            </div>
+            
+            <h2>📋 İlk 20 Aracın Karşılaştırması</h2>
+            <table>
+                <tr>
+                    <th>Sıra</th>
+    
+                    <th colspan="3">Malatya Merkezilik</th>
+        
+                    <th colspan="3">Karar Ağacı</th>
+        
+                    <th colspan="3">Rastgele Orman</th>
+        
+                    <th colspan="3">Doğrusal Regresyon</th>
+        
+                    <th colspan="3">XGBoost</th>
+        
+                </tr>
+                <tr>
+                    <th></th>
+    
+                    <th>Araç ID</th>
+                    <th>Skor</th>
+                    <th>Araç Bilgisi</th>
+        
+                    <th>Araç ID</th>
+                    <th>Skor</th>
+                    <th>Araç Bilgisi</th>
+        
+                    <th>Araç ID</th>
+                    <th>Skor</th>
+                    <th>Araç Bilgisi</th>
+        
+                    <th>Araç ID</th>
+                    <th>Skor</th>
+                    <th>Araç Bilgisi</th>
+        
+                    <th>Araç ID</th>
+                    <th>Skor</th>
+                    <th>Araç Bilgisi</th>
+        
+                </tr>
+    <tr><td><strong>1</strong></td>
+                    <td>35</td>
+                    <td>34.3794</td>
+                    <td>Chevrolet Equinox (Yıl: 2018)</td>
+            
+                    <td>42</td>
+                    <td>-66.8380</td>
+                    <td>Chevrolet Malibu (Yıl: 2018)</td>
+            
+                    <td>53</td>
+                    <td>-159.7669</td>
+                    <td>Jeep Cherokee (Yıl: 2020)</td>
+            
+                    <td>40</td>
+                    <td>-570.9323</td>
+                    <td>Mazda Mazda6 (Yıl: 2016)</td>
+            
+                    <td>44</td>
+                    <td>-1301.6217</td>
+                    <td>Porsche Panamera (Yıl: 2012)</td>
+            </tr><tr><td><strong>2</strong></td>
+                    <td>49</td>
+                    <td>34.1916</td>
+                    <td>Audi A6 (Yıl: 2019)</td>
+            
+                    <td>53</td>
+                    <td>-186.1480</td>
+                    <td>Jeep Cherokee (Yıl: 2020)</td>
+            
+                    <td>35</td>
+                    <td>-1388.4040</td>
+                    <td>Chevrolet Equinox (Yıl: 2018)</td>
+            
+                    <td>50</td>
+                    <td>-732.4706</td>
+                    <td>Kia Sorento (Yıl: 2014)</td>
+            
+                    <td>39</td>
+                    <td>-1319.9072</td>
+                    <td>Jeep Grand Cherokee (Yıl: 2020)</td>
+            </tr><tr><td><strong>3</strong></td>
+                    <td>34</td>
+                    <td>33.8423</td>
+                    <td>Kia Forte (Yıl: 2020)</td>
+            
+                    <td>35</td>
+                    <td>-748.6680</td>
+                    <td>Chevrolet Equinox (Yıl: 2018)</td>
+            
+                    <td>39</td>
+                    <td>-1628.2067</td>
+                    <td>Jeep Grand Cherokee (Yıl: 2020)</td>
+            
+                    <td>33</td>
+                    <td>-840.6951</td>
+                    <td>Audi R8 (Yıl: 2010)</td>
+            
+                    <td>31</td>
+                    <td>-1349.0388</td>
+                    <td>Ford Mustang (Yıl: 2018)</td>
+            </tr><tr><td><strong>4</strong></td>
+                    <td>45</td>
+                    <td>33.7315</td>
+                    <td>Nissan Pathfinder (Yıl: 2022)</td>
+            
+                    <td>57</td>
+                    <td>-1151.4980</td>
+                    <td>Porsche Macan (Yıl: 2011)</td>
+            
+                    <td>52</td>
+                    <td>-3081.1138</td>
+                    <td>Mazda Mazda3 (Yıl: 2019)</td>
+            
+                    <td>52</td>
+                    <td>-990.9429</td>
+                    <td>Mazda Mazda3 (Yıl: 2019)</td>
+            
+                    <td>53</td>
+                    <td>-1427.0104</td>
+                    <td>Jeep Cherokee (Yıl: 2020)</td>
+            </tr><tr><td><strong>5</strong></td>
+                    <td>36</td>
+                    <td>33.6540</td>
+                    <td>Mazda Mazda3 (Yıl: 2014)</td>
+            
+                    <td>45</td>
+                    <td>-1342.9820</td>
+                    <td>Nissan Pathfinder (Yıl: 2022)</td>
+            
+                    <td>31</td>
+                    <td>-3332.5059</td>
+                    <td>Ford Mustang (Yıl: 2018)</td>
+            
+                    <td>31</td>
+                    <td>-1232.3153</td>
+                    <td>Ford Mustang (Yıl: 2018)</td>
+            
+                    <td>34</td>
+                    <td>-1695.2958</td>
+                    <td>Kia Forte (Yıl: 2020)</td>
+            </tr><tr><td><strong>6</strong></td>
+                    <td>54</td>
+                    <td>33.3447</td>
+                    <td>Lexus IS (Yıl: 2017)</td>
+            
+                    <td>39</td>
+                    <td>-4197.2820</td>
+                    <td>Jeep Grand Cherokee (Yıl: 2020)</td>
+            
+                    <td>55</td>
+                    <td>-4575.1501</td>
+                    <td>Chrysler 300 (Yıl: 2010)</td>
+            
+                    <td>54</td>
+                    <td>-1288.6913</td>
+                    <td>Lexus IS (Yıl: 2017)</td>
+            
+                    <td>42</td>
+                    <td>-1797.0548</td>
+                    <td>Chevrolet Malibu (Yıl: 2018)</td>
+            </tr><tr><td><strong>7</strong></td>
+                    <td>37</td>
+                    <td>32.2748</td>
+                    <td>Tesla Model Y (Yıl: 2018)</td>
+            
+                    <td>44</td>
+                    <td>-5190.3520</td>
+                    <td>Porsche Panamera (Yıl: 2012)</td>
+            
+                    <td>40</td>
+                    <td>-4721.9129</td>
+                    <td>Mazda Mazda6 (Yıl: 2016)</td>
+            
+                    <td>35</td>
+                    <td>-1767.7212</td>
+                    <td>Chevrolet Equinox (Yıl: 2018)</td>
+            
+                    <td>52</td>
+                    <td>-2385.3836</td>
+                    <td>Mazda Mazda3 (Yıl: 2019)</td>
+            </tr><tr><td><strong>8</strong></td>
+                    <td>31</td>
+                    <td>31.4483</td>
+                    <td>Ford Mustang (Yıl: 2018)</td>
+            
+                    <td>52</td>
+                    <td>-5366.5180</td>
+                    <td>Mazda Mazda3 (Yıl: 2019)</td>
+            
+                    <td>38</td>
+                    <td>-4790.3332</td>
+                    <td>Ram 1500 (Yıl: 2021)</td>
+            
+                    <td>39</td>
+                    <td>-2020.7645</td>
+                    <td>Jeep Grand Cherokee (Yıl: 2020)</td>
+            
+                    <td>55</td>
+                    <td>-2782.3010</td>
+                    <td>Chrysler 300 (Yıl: 2010)</td>
+            </tr><tr><td><strong>9</strong></td>
+                    <td>48</td>
+                    <td>30.6074</td>
+                    <td>Volvo V60 (Yıl: 2018)</td>
+            
+                    <td>34</td>
+                    <td>-6631.3880</td>
+                    <td>Kia Forte (Yıl: 2020)</td>
+            
+                    <td>43</td>
+                    <td>-5052.5333</td>
+                    <td>Chrysler Pacifica (Yıl: 2025)</td>
+            
+                    <td>37</td>
+                    <td>-2043.0062</td>
+                    <td>Tesla Model Y (Yıl: 2018)</td>
+            
+                    <td>56</td>
+                    <td>-2947.0800</td>
+                    <td>Nissan Pathfinder (Yıl: 2020)</td>
+            </tr><tr><td><strong>10</strong></td>
+                    <td>56</td>
+                    <td>30.1506</td>
+                    <td>Nissan Pathfinder (Yıl: 2020)</td>
+            
+                    <td>54</td>
+                    <td>-7658.7220</td>
+                    <td>Lexus IS (Yıl: 2017)</td>
+            
+                    <td>36</td>
+                    <td>-5423.8142</td>
+                    <td>Mazda Mazda3 (Yıl: 2014)</td>
+            
+                    <td>53</td>
+                    <td>-2280.3268</td>
+                    <td>Jeep Cherokee (Yıl: 2020)</td>
+            
+                    <td>57</td>
+                    <td>-3118.6463</td>
+                    <td>Porsche Macan (Yıl: 2011)</td>
+            </tr><tr><td><strong>11</strong></td>
+                    <td>40</td>
+                    <td>29.9040</td>
+                    <td>Mazda Mazda6 (Yıl: 2016)</td>
+            
+                    <td>56</td>
+                    <td>-8060.1280</td>
+                    <td>Nissan Pathfinder (Yıl: 2020)</td>
+            
+                    <td>34</td>
+                    <td>-5435.4030</td>
+                    <td>Kia Forte (Yıl: 2020)</td>
+            
+                    <td>44</td>
+                    <td>-2338.8528</td>
+                    <td>Porsche Panamera (Yıl: 2012)</td>
+            
+                    <td>36</td>
+                    <td>-3334.5051</td>
+                    <td>Mazda Mazda3 (Yıl: 2014)</td>
+            </tr><tr><td><strong>12</strong></td>
+                    <td>39</td>
+                    <td>29.5917</td>
+                    <td>Jeep Grand Cherokee (Yıl: 2020)</td>
+            
+                    <td>31</td>
+                    <td>-8268.7880</td>
+                    <td>Ford Mustang (Yıl: 2018)</td>
+            
+                    <td>54</td>
+                    <td>-5534.8633</td>
+                    <td>Lexus IS (Yıl: 2017)</td>
+            
+                    <td>48</td>
+                    <td>-2491.8164</td>
+                    <td>Volvo V60 (Yıl: 2018)</td>
+            
+                    <td>43</td>
+                    <td>-3546.6984</td>
+                    <td>Chrysler Pacifica (Yıl: 2025)</td>
+            </tr><tr><td><strong>13</strong></td>
+                    <td>57</td>
+                    <td>28.8556</td>
+                    <td>Porsche Macan (Yıl: 2011)</td>
+            
+                    <td>38</td>
+                    <td>-9995.0920</td>
+                    <td>Ram 1500 (Yıl: 2021)</td>
+            
+                    <td>42</td>
+                    <td>-5869.9662</td>
+                    <td>Chevrolet Malibu (Yıl: 2018)</td>
+            
+                    <td>38</td>
+                    <td>-3245.5055</td>
+                    <td>Ram 1500 (Yıl: 2021)</td>
+            
+                    <td>40</td>
+                    <td>-4165.6522</td>
+                    <td>Mazda Mazda6 (Yıl: 2016)</td>
+            </tr><tr><td><strong>14</strong></td>
+                    <td>47</td>
+                    <td>28.4236</td>
+                    <td>Subaru Crosstrek (Yıl: 2012)</td>
+            
+                    <td>46</td>
+                    <td>-10043.7820</td>
+                    <td>Cadillac XT5 (Yıl: 2015)</td>
+            
+                    <td>45</td>
+                    <td>-6105.2662</td>
+                    <td>Nissan Pathfinder (Yıl: 2022)</td>
+            
+                    <td>46</td>
+                    <td>-3283.4346</td>
+                    <td>Cadillac XT5 (Yıl: 2015)</td>
+            
+                    <td>54</td>
+                    <td>-4544.7456</td>
+                    <td>Lexus IS (Yıl: 2017)</td>
+            </tr><tr><td><strong>15</strong></td>
+                    <td>50</td>
+                    <td>27.2003</td>
+                    <td>Kia Sorento (Yıl: 2014)</td>
+            
+                    <td>49</td>
+                    <td>-10810.0220</td>
+                    <td>Audi A6 (Yıl: 2019)</td>
+            
+                    <td>44</td>
+                    <td>-6221.7708</td>
+                    <td>Porsche Panamera (Yıl: 2012)</td>
+            
+                    <td>57</td>
+                    <td>-3657.6884</td>
+                    <td>Porsche Macan (Yıl: 2011)</td>
+            
+                    <td>30</td>
+                    <td>-4552.4834</td>
+                    <td>Ford Explorer (Yıl: 2013)</td>
+            </tr><tr><td><strong>16</strong></td>
+                    <td>46</td>
+                    <td>27.0319</td>
+                    <td>Cadillac XT5 (Yıl: 2015)</td>
+            
+                    <td>40</td>
+                    <td>-11695.6680</td>
+                    <td>Mazda Mazda6 (Yıl: 2016)</td>
+            
+                    <td>50</td>
+                    <td>-6275.5735</td>
+                    <td>Kia Sorento (Yıl: 2014)</td>
+            
+                    <td>34</td>
+                    <td>-3767.8742</td>
+                    <td>Kia Forte (Yıl: 2020)</td>
+            
+                    <td>50</td>
+                    <td>-5697.3750</td>
+                    <td>Kia Sorento (Yıl: 2014)</td>
+            </tr><tr><td><strong>17</strong></td>
+                    <td>42</td>
+                    <td>26.9503</td>
+                    <td>Chevrolet Malibu (Yıl: 2018)</td>
+            
+                    <td>41</td>
+                    <td>-12058.2680</td>
+                    <td>BMW M3 (Yıl: 2012)</td>
+            
+                    <td>59</td>
+                    <td>-6808.0950</td>
+                    <td>Volkswagen Tiguan (Yıl: 2010)</td>
+            
+                    <td>45</td>
+                    <td>-3772.5195</td>
+                    <td>Nissan Pathfinder (Yıl: 2022)</td>
+            
+                    <td>35</td>
+                    <td>-6143.3664</td>
+                    <td>Chevrolet Equinox (Yıl: 2018)</td>
+            </tr><tr><td><strong>18</strong></td>
+                    <td>53</td>
+                    <td>26.8222</td>
+                    <td>Jeep Cherokee (Yıl: 2020)</td>
+            
+                    <td>50</td>
+                    <td>-12813.2180</td>
+                    <td>Kia Sorento (Yıl: 2014)</td>
+            
+                    <td>56</td>
+                    <td>-6887.7602</td>
+                    <td>Nissan Pathfinder (Yıl: 2020)</td>
+            
+                    <td>56</td>
+                    <td>-3968.4282</td>
+                    <td>Nissan Pathfinder (Yıl: 2020)</td>
+            
+                    <td>47</td>
+                    <td>-6762.3447</td>
+                    <td>Subaru Crosstrek (Yıl: 2012)</td>
+            </tr><tr><td><strong>19</strong></td>
+                    <td>52</td>
+                    <td>25.4251</td>
+                    <td>Mazda Mazda3 (Yıl: 2019)</td>
+            
+                    <td>55</td>
+                    <td>-13894.8080</td>
+                    <td>Chrysler 300 (Yıl: 2010)</td>
+            
+                    <td>30</td>
+                    <td>-6963.9611</td>
+                    <td>Ford Explorer (Yıl: 2013)</td>
+            
+                    <td>42</td>
+                    <td>-4070.6435</td>
+                    <td>Chevrolet Malibu (Yıl: 2018)</td>
+            
+                    <td>46</td>
+                    <td>-6874.1045</td>
+                    <td>Cadillac XT5 (Yıl: 2015)</td>
+            </tr><tr><td><strong>20</strong></td>
+                    <td>55</td>
+                    <td>24.3713</td>
+                    <td>Chrysler 300 (Yıl: 2010)</td>
+            
+                    <td>48</td>
+                    <td>-14046.6820</td>
+                    <td>Volvo V60 (Yıl: 2018)</td>
+            
+                    <td>49</td>
+                    <td>-7352.9090</td>
+                    <td>Audi A6 (Yıl: 2019)</td>
+            
+                    <td>58</td>
+                    <td>-4633.9706</td>
+                    <td>Porsche Panamera (Yıl: 2019)</td>
+            
+                    <td>49</td>
+                    <td>-7389.0534</td>
+                    <td>Audi A6 (Yıl: 2019)</td>
+            </tr>
+            </table>
+            
+            <h2>📈 Model Uyumu Analizi</h2>
+            <div class="summary-box">
+    
+                <h3>En Çok Modelde Görünen Araçlar (İlk 20'de)</h3>
+                <table>
+                    <tr>
+                        <th>Araç ID</th>
+                        <th>Kaç Modelde Göründü</th>
+                        <th>Hangi Modeller</th>
+                        <th>Araç Bilgisi</th>
+                        <th>Ortalama Skor</th>
+                    </tr>
+    
+                    <tr>
+                        <td><strong>35</strong></td>
+                        <td>5/5</td>
+                        <td>Malatya Merkezilik, Karar Ağacı, Rastgele Orman, Doğrusal Regresyon, XGBoost</td>
+                        <td>Chevrolet Equinox (Yıl: 2018)</td>
+                        <td>-2002.7560</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>34</strong></td>
+                        <td>5/5</td>
+                        <td>Malatya Merkezilik, Karar Ağacı, Rastgele Orman, Doğrusal Regresyon, XGBoost</td>
+                        <td>Kia Forte (Yıl: 2020)</td>
+                        <td>-3499.2237</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>54</strong></td>
+                        <td>5/5</td>
+                        <td>Malatya Merkezilik, Karar Ağacı, Rastgele Orman, Doğrusal Regresyon, XGBoost</td>
+                        <td>Lexus IS (Yıl: 2017)</td>
+                        <td>-3798.7355</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>31</strong></td>
+                        <td>5/5</td>
+                        <td>Malatya Merkezilik, Karar Ağacı, Rastgele Orman, Doğrusal Regresyon, XGBoost</td>
+                        <td>Ford Mustang (Yıl: 2018)</td>
+                        <td>-2830.2399</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>56</strong></td>
+                        <td>5/5</td>
+                        <td>Malatya Merkezilik, Karar Ağacı, Rastgele Orman, Doğrusal Regresyon, XGBoost</td>
+                        <td>Nissan Pathfinder (Yıl: 2020)</td>
+                        <td>-4366.6492</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>40</strong></td>
+                        <td>5/5</td>
+                        <td>Malatya Merkezilik, Karar Ağacı, Rastgele Orman, Doğrusal Regresyon, XGBoost</td>
+                        <td>Mazda Mazda6 (Yıl: 2016)</td>
+                        <td>-4224.8523</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>39</strong></td>
+                        <td>5/5</td>
+                        <td>Malatya Merkezilik, Karar Ağacı, Rastgele Orman, Doğrusal Regresyon, XGBoost</td>
+                        <td>Jeep Grand Cherokee (Yıl: 2020)</td>
+                        <td>-1827.3137</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>50</strong></td>
+                        <td>5/5</td>
+                        <td>Malatya Merkezilik, Karar Ağacı, Rastgele Orman, Doğrusal Regresyon, XGBoost</td>
+                        <td>Kia Sorento (Yıl: 2014)</td>
+                        <td>-5098.2874</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>42</strong></td>
+                        <td>5/5</td>
+                        <td>Malatya Merkezilik, Karar Ağacı, Rastgele Orman, Doğrusal Regresyon, XGBoost</td>
+                        <td>Chevrolet Malibu (Yıl: 2018)</td>
+                        <td>-2355.5104</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>53</strong></td>
+                        <td>5/5</td>
+                        <td>Malatya Merkezilik, Karar Ağacı, Rastgele Orman, Doğrusal Regresyon, XGBoost</td>
+                        <td>Jeep Cherokee (Yıl: 2020)</td>
+                        <td>-805.2860</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>52</strong></td>
+                        <td>5/5</td>
+                        <td>Malatya Merkezilik, Karar Ağacı, Rastgele Orman, Doğrusal Regresyon, XGBoost</td>
+                        <td>Mazda Mazda3 (Yıl: 2019)</td>
+                        <td>-2359.7066</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>49</strong></td>
+                        <td>4/5</td>
+                        <td>Malatya Merkezilik, Karar Ağacı, Rastgele Orman, XGBoost</td>
+                        <td>Audi A6 (Yıl: 2019)</td>
+                        <td>-6379.4482</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>45</strong></td>
+                        <td>4/5</td>
+                        <td>Malatya Merkezilik, Karar Ağacı, Rastgele Orman, Doğrusal Regresyon</td>
+                        <td>Nissan Pathfinder (Yıl: 2022)</td>
+                        <td>-2796.7591</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>57</strong></td>
+                        <td>4/5</td>
+                        <td>Malatya Merkezilik, Karar Ağacı, Doğrusal Regresyon, XGBoost</td>
+                        <td>Porsche Macan (Yıl: 2011)</td>
+                        <td>-1974.7443</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>46</strong></td>
+                        <td>4/5</td>
+                        <td>Malatya Merkezilik, Karar Ağacı, Doğrusal Regresyon, XGBoost</td>
+                        <td>Cadillac XT5 (Yıl: 2015)</td>
+                        <td>-5043.5723</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>55</strong></td>
+                        <td>4/5</td>
+                        <td>Malatya Merkezilik, Karar Ağacı, Rastgele Orman, XGBoost</td>
+                        <td>Chrysler 300 (Yıl: 2010)</td>
+                        <td>-5306.9720</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>44</strong></td>
+                        <td>4/5</td>
+                        <td>Karar Ağacı, Rastgele Orman, Doğrusal Regresyon, XGBoost</td>
+                        <td>Porsche Panamera (Yıl: 2012)</td>
+                        <td>-3763.1493</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>36</strong></td>
+                        <td>3/5</td>
+                        <td>Malatya Merkezilik, Rastgele Orman, XGBoost</td>
+                        <td>Mazda Mazda3 (Yıl: 2014)</td>
+                        <td>-2908.2218</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>48</strong></td>
+                        <td>3/5</td>
+                        <td>Malatya Merkezilik, Karar Ağacı, Doğrusal Regresyon</td>
+                        <td>Volvo V60 (Yıl: 2018)</td>
+                        <td>-5502.6303</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>38</strong></td>
+                        <td>3/5</td>
+                        <td>Karar Ağacı, Rastgele Orman, Doğrusal Regresyon</td>
+                        <td>Ram 1500 (Yıl: 2021)</td>
+                        <td>-6010.3102</td>
+                    </tr>
+        
+                </table>
+            </div>
+    
+            <h2>📝 Açıklama</h2>
+            <div class="summary-box">
+                <p>
+                    Bu rapor, farklı makine öğrenmesi modellerinin çekirdek grup içindeki en merkezi araçları
+                    nasıl belirlediğini karşılaştırmaktadır. Her model, aynı çekirdek grup için analiz yapmış
+                    ve araçları merkezilik skorlarına göre sıralamıştır.
+                </p>
+                <p>
+                    <strong>Analiz Metrikleri:</strong>
+                </p>
+                <ul>
+                    <li><strong>1. Sıradaki Araç:</strong> Her modelin en merkezi bulduğu araç</li>
+                    <li><strong>İlk {top_n_table} Karşılaştırması:</strong> Her modelin ilk {top_n_table} sıradaki araçları</li>
+                    <li><strong>Model Uyumu:</strong> Hangi araçların birden fazla modelde üst sıralarda yer aldığı</li>
+                </ul>
+            </div>
+        </div>
+    </body>
+    </html>
+    

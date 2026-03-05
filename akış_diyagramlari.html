@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akış Diyagramları - Veri Madenciliği Projesi</title>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10.6.1/dist/mermaid.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 95%;
+            width: 100%;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            padding: 40px;
+        }
+        
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 40px;
+            font-size: 1.1em;
+        }
+        
+        .diagram-section {
+            margin-bottom: 60px;
+            padding: 30px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border-left: 5px solid #667eea;
+        }
+        
+        .diagram-section h2 {
+            color: #333;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e0e0e0;
+        }
+        
+        .diagram-section p {
+            color: #555;
+            margin-bottom: 20px;
+            font-size: 1.05em;
+        }
+        
+        .mermaid {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin: 20px 0;
+            overflow: hidden;
+            min-height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+        }
+        
+        .mermaid svg {
+            font-size: 18px !important;
+        }
+        
+        .mermaid .nodeLabel,
+        .mermaid .edgeLabel {
+            font-size: 18px !important;
+            font-weight: 500;
+        }
+        
+        .mermaid .label {
+            font-size: 18px !important;
+        }
+        
+        .mermaid text {
+            font-size: 18px !important;
+            font-weight: 500;
+        }
+        
+        .toc {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 40px;
+            border: 2px solid #e0e0e0;
+        }
+        
+        .toc h2 {
+            color: #333;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+        
+        .toc ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .toc li {
+            margin: 10px 0;
+        }
+        
+        .toc a {
+            color: #667eea;
+            text-decoration: none;
+            font-size: 1.1em;
+            transition: color 0.3s;
+            display: block;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        
+        .toc a:hover {
+            color: #764ba2;
+            background: #e8eaf6;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #e0e0e0;
+            color: #666;
+        }
+        
+        
+        @media print {
+            body {
+                background: white;
+            }
+            
+            .container {
+                box-shadow: none;
+            }
+            
+            .diagram-section {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Akış Diyagramları</h1>
+        <p class="subtitle">Araç Fiyat Tahmini için Veri Madenciliği ve Makine Öğrenmesi Yöntemleri</p>
+        
+        <div class="toc">
+            <h2>İçindekiler</h2>
+            <ul>
+                <li><a href="#veri-on-isleme">1. Veri Ön İşleme Akış Şeması</a></li>
+                <li><a href="#malatya-merkezilik">2. Malatya Merkezilik Yöntemi Akış Şeması</a></li>
+                <li><a href="#makine-ogrenmesi">3. Makine Öğrenmesi Modelleri Akış Şeması</a></li>
+                <li><a href="#analiz-raporu">4. Analiz Raporu Oluşturma Akış Şeması</a></li>
+            </ul>
+        </div>
+        
+        <!-- 1. Veri Ön İşleme -->
+        <div class="diagram-section" id="veri-on-isleme">
+            <h2>1. Veri Ön İşleme Akış Şeması</h2>
+            <p>Veri setinin ön işleme sürecini gösteren akış diyagramı. Kategorik ve sayısal özelliklerin işlenmesi, eksik değerlerin doldurulması gibi adımları içerir.</p>
+            <div class="mermaid" id="diagram-0">
+flowchart LR
+    A[Veri Seti Yükleme] --> B[Kategorik Kolonları Belirle]
+    B --> C[Label Encoding Uygula]
+    C --> D[Sayısal Kolonları Belirle]
+    D --> E[Eksik Değerleri Tespit Et]
+    E --> F{Eksik Değer Var mı?}
+    F -->|Evet| G[Medyan ile Doldur]
+    F -->|Hayır| H[Ön İşlenmiş Veri Seti]
+    G --> H
+    
+    style A fill:#e1f5ff
+    style B fill:#fff4e1
+    style C fill:#fff4e1
+    style D fill:#fff4e1
+    style E fill:#ffe1e1
+    style F fill:#ffe1e1
+    style G fill:#e1ffe1
+    style H fill:#e1f5ff
+            </div>
+        </div>
+        
+        <!-- 2. Malatya Merkezilik -->
+        <div class="diagram-section" id="malatya-merkezilik">
+            <h2>2. Malatya Merkezilik Yöntemi Akış Şeması</h2>
+            <p>Ağ tabanlı merkezilik ölçüsü hesaplama sürecini gösteren akış diyagramı. Graf oluşturma, benzerlik hesaplama ve merkezilik skoru hesaplama adımlarını içerir.</p>
+            <div class="mermaid" id="diagram-1">
+flowchart LR
+    A[Çekirdek Araçları Seç] --> B[Boş Graf Oluştur G]
+    B --> C[Araçları Düğüm Olarak Grafa Ekle]
+    C --> D[Araç Çiftlerini Seç i, j]
+    D --> E[Benzerlik Ağırlığını Hesapla]
+    E --> F{Ağırlık ≥ Eşik Değer?}
+    F -->|Hayır| G[Atla]
+    F -->|Evet| H[Kenar Ekle Ağırlıklı]
+    G --> I{Tüm Kenarlar Tamamlandı mı?}
+    H --> I
+    I -->|Hayır| D
+    I -->|Evet| J[Ağırlıklı Dereceleri Hesapla]
+    J --> K[Malatya Merkezilik Skorlarını Hesapla]
+    K --> L[Skorlara Göre Sırala ve Raporla]
+    
+    style A fill:#e1f5ff
+    style B fill:#e1f5ff
+    style C fill:#e1f5ff
+    style D fill:#fff4e1
+    style E fill:#fff4e1
+    style F fill:#ffe1e1
+    style G fill:#e1ffe1
+    style H fill:#e1ffe1
+    style I fill:#ffe1e1
+    style J fill:#e1f5ff
+    style K fill:#e1f5ff
+    style L fill:#e1f5ff
+            </div>
+        </div>
+        
+        <!-- 3. Makine Öğrenmesi Modelleri -->
+        <div class="diagram-section" id="makine-ogrenmesi">
+            <h2>3. Makine Öğrenmesi Modelleri Akış Şeması</h2>
+            <p>Tüm makine öğrenmesi modelleri için ortak merkezilik skoru hesaplama sürecini gösteren akış diyagramı. Model eğitimi, feature importance hesaplama ve skor birleştirme adımlarını içerir.</p>
+            <div class="mermaid" id="diagram-2">
+flowchart LR
+    A[Çekirdek Grup Seç] --> B[Her Araç İçin Döngü Başlat]
+    B --> C[Hedef Aracı Hariç Tut]
+    C --> D[Diğer Araçlarla Model Eğit]
+    D --> E[Feature Importance Hesapla]
+    E --> F[Benzerlik Skoru Hesapla]
+    F --> G[Tahmin Yap]
+    G --> H[Tahmin Doğruluğu Hesapla]
+    H --> I[Merkezilik Skorunu Birleştir]
+    I --> J{Tüm Araçlar Tamamlandı mı?}
+    J -->|Hayır| B
+    J -->|Evet| K[Skorlara Göre Sırala]
+    K --> L[Raporla]
+    
+    style A fill:#e1f5ff
+    style B fill:#fff4e1
+    style C fill:#fff4e1
+    style D fill:#e1f5ff
+    style E fill:#e1f5ff
+    style F fill:#e1f5ff
+    style G fill:#e1f5ff
+    style H fill:#e1f5ff
+    style I fill:#e1ffe1
+    style J fill:#ffe1e1
+    style K fill:#e1f5ff
+    style L fill:#e1f5ff
+            </div>
+        </div>
+        
+        <!-- 4. Analiz Raporu Oluşturma -->
+        <div class="diagram-section" id="analiz-raporu">
+            <h2>4. Analiz Raporu Oluşturma Akış Şeması</h2>
+            <p>Model karşılaştırma raporu oluşturma sürecini gösteren akış diyagramı. Rapor okuma, veri çıkarma, karşılaştırma tablosu oluşturma ve HTML raporu oluşturma adımlarını içerir.</p>
+            <div class="mermaid" id="diagram-3">
+flowchart LR
+    A[Çekirdek Boyutunu Al] --> B[Her Model İçin Döngü Başlat]
+    B --> C[Rapor Dosyasını Bul]
+    C --> D[HTML Parse Et]
+    D --> E[Verileri Çıkar]
+    E --> F{Tüm Modeller Tamamlandı mı?}
+    F -->|Hayır| B
+    F -->|Evet| G[Karşılaştırma Tablosu Oluştur]
+    G --> H[Model Uyumu Analizi Yap]
+    H --> I[HTML Raporu Oluştur]
+    I --> J[Dosyaya Kaydet]
+    J --> K[Tamamlandı]
+    
+    style A fill:#e1f5ff
+    style B fill:#fff4e1
+    style C fill:#e1f5ff
+    style D fill:#e1f5ff
+    style E fill:#e1f5ff
+    style F fill:#ffe1e1
+    style G fill:#e1ffe1
+    style H fill:#e1ffe1
+    style I fill:#e1f5ff
+    style J fill:#e1f5ff
+    style K fill:#e1f5ff
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p><strong>Veri Madenciliği Projesi</strong> - Tüm Akış Diyagramları</p>
+            <p>Oluşturulma Tarihi: 2024</p>
+        </div>
+    </div>
+    
+    <script>
+        // Mermaid'i başlat
+        mermaid.initialize({ 
+            startOnLoad: true,
+            theme: 'default',
+            flowchart: {
+                useMaxWidth: false,
+                htmlLabels: true,
+                curve: 'linear',
+                padding: 30,
+                nodeSpacing: 120,
+                rankSpacing: 150
+            },
+            themeVariables: {
+                fontSize: '18px',
+                fontFamily: 'Segoe UI, Tahoma, Geneva, Verdana, sans-serif',
+                primaryTextColor: '#333',
+                primaryColor: '#667eea',
+                lineColor: '#333',
+                secondaryColor: '#764ba2',
+                tertiaryColor: '#e1f5ff'
+            }
+        });
+    </script>
+</body>
+</html>

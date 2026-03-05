@@ -1,0 +1,241 @@
+
+    <html>
+    <head>
+        <title>Random Forest Çekirdek Test Raporu - Optimize Edilmiş</title>
+        <style>
+            body { font-family: Arial, sans-serif; background-color: #f4f4f4; margin: 20px; }
+            h1 { text-align: center; color: #333; }
+            h2 { color: #555; border-bottom: 2px solid #ccc; padding-bottom: 5px; }
+            h3 { color: #666; margin-top: 30px; }
+            .container { width: 90%; margin: auto; background-color: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+            table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+            th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+            th { background-color: #f0f0f0; }
+            tr:nth-child(even) { background-color: #f9f9f9; }
+            .info { background-color: #e7f3ff; padding: 15px; border-radius: 5px; margin-bottom: 20px; }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>Random Forest Çekirdek Test Raporu - Optimize Edilmiş</h1>
+            <p><strong>Rapor Tarihi:</strong> 2025-12-21 21:57:53</p>
+            <p><strong>Çekirdek Boyutu:</strong> 500000 araç</p>
+            
+            <div class="info">
+                <strong>ℹ️ Model Bilgisi:</strong><br>
+                Rastgele Orman (Random Forest) - Ensemble öğrenme yöntemi (bagging)<br>
+                Model eğitimi: N ağacın ortalaması alınır<br>
+                Formül: ŷ = (1/N) × Σᵢ₌₁ᴺ ŷᵢ
+            </div>
+            
+            <h2>Test Edilen 500000 Aracın Model Tahmin Skorlarına Göre Sıralaması</h2>
+            <p>Çekirdek 500000 araca eklendiğinde model tahmin doğruluğuna göre sıralama (en iyi tahmin edilen 20 araç gösteriliyor):</p>
+            <table>
+                <tr>
+                    <th>Sıra</th>
+                    <th>Test Edilen Araç ID</th>
+                    <th>Tahmin Skoru</th>
+                    <th>Araç Bilgisi</th>
+                </tr>
+    
+                <tr>
+                    <td>1</td>
+                    <td>629033</td>
+                    <td>-0.0030</td>
+                    <td>Ram 3500 (Yıl: 2010)</td>
+                </tr>
+        
+                <tr>
+                    <td>2</td>
+                    <td>552858</td>
+                    <td>-0.0038</td>
+                    <td>Audi Q7 (Yıl: 2017)</td>
+                </tr>
+        
+                <tr>
+                    <td>3</td>
+                    <td>868803</td>
+                    <td>-0.0058</td>
+                    <td>Mazda CX-9 (Yıl: 2023)</td>
+                </tr>
+        
+                <tr>
+                    <td>4</td>
+                    <td>972704</td>
+                    <td>-0.0069</td>
+                    <td>Tesla Model 3 (Yıl: 2020)</td>
+                </tr>
+        
+                <tr>
+                    <td>5</td>
+                    <td>596340</td>
+                    <td>-0.0074</td>
+                    <td>GMC Sierra (Yıl: 2019)</td>
+                </tr>
+        
+                <tr>
+                    <td>6</td>
+                    <td>683883</td>
+                    <td>-0.0107</td>
+                    <td>Chrysler 300 (Yıl: 2018)</td>
+                </tr>
+        
+                <tr>
+                    <td>7</td>
+                    <td>996619</td>
+                    <td>-0.0130</td>
+                    <td>Mercedes-Benz S-Class (Yıl: 2018)</td>
+                </tr>
+        
+                <tr>
+                    <td>8</td>
+                    <td>877450</td>
+                    <td>-0.0137</td>
+                    <td>Ram 2500 (Yıl: 2014)</td>
+                </tr>
+        
+                <tr>
+                    <td>9</td>
+                    <td>707257</td>
+                    <td>-0.0147</td>
+                    <td>Ford Mustang (Yıl: 2020)</td>
+                </tr>
+        
+                <tr>
+                    <td>10</td>
+                    <td>805025</td>
+                    <td>-0.0169</td>
+                    <td>Honda Pilot (Yıl: 2021)</td>
+                </tr>
+        
+                <tr>
+                    <td>11</td>
+                    <td>824724</td>
+                    <td>-0.0177</td>
+                    <td>Hyundai Tucson (Yıl: 2017)</td>
+                </tr>
+        
+                <tr>
+                    <td>12</td>
+                    <td>692833</td>
+                    <td>-0.0182</td>
+                    <td>Ford Escape (Yıl: 2017)</td>
+                </tr>
+        
+                <tr>
+                    <td>13</td>
+                    <td>859650</td>
+                    <td>-0.0270</td>
+                    <td>Mercedes-Benz C-Class (Yıl: 2012)</td>
+                </tr>
+        
+                <tr>
+                    <td>14</td>
+                    <td>909044</td>
+                    <td>-0.0278</td>
+                    <td>Dodge Charger (Yıl: 2015)</td>
+                </tr>
+        
+                <tr>
+                    <td>15</td>
+                    <td>555927</td>
+                    <td>-0.0306</td>
+                    <td>Mercedes-Benz S-Class (Yıl: 2024)</td>
+                </tr>
+        
+                <tr>
+                    <td>16</td>
+                    <td>589781</td>
+                    <td>-0.0369</td>
+                    <td>Toyota Camry (Yıl: 2019)</td>
+                </tr>
+        
+                <tr>
+                    <td>17</td>
+                    <td>818163</td>
+                    <td>-0.0385</td>
+                    <td>Hyundai Tucson (Yıl: 2021)</td>
+                </tr>
+        
+                <tr>
+                    <td>18</td>
+                    <td>969100</td>
+                    <td>-0.0391</td>
+                    <td>Chrysler 300 (Yıl: 2025)</td>
+                </tr>
+        
+                <tr>
+                    <td>19</td>
+                    <td>635741</td>
+                    <td>-0.0462</td>
+                    <td>Ford Mustang (Yıl: 2023)</td>
+                </tr>
+        
+                <tr>
+                    <td>20</td>
+                    <td>739314</td>
+                    <td>-0.0466</td>
+                    <td>Ford Explorer (Yıl: 2022)</td>
+                </tr>
+        
+            </table>
+            
+            <h3>Model Açıklaması</h3>
+            <p>
+                Bu rapor, araç fiyat tahmini için Rastgele Orman (Random Forest) modeli kullanılarak oluşturulmuştur.
+                Rastgele orman, birden fazla karar ağacının birleşiminden oluşan bir ensemble öğrenme yöntemidir.
+                Her karar ağacı, veri setinin farklı bir alt kümesi ve rastgele seçilmiş özellikler kullanılarak eğitilir.
+                Nihai tahmin, tüm ağaçların tahminlerinin ortalaması alınarak elde edilir.
+            </p>
+            
+            <h3>Random Forest Algoritması</h3>
+            <p>
+                <strong>Ensemble Mantığı (Bagging):</strong><br>
+                ŷ = (1/N) × Σᵢ₌₁ᴺ ŷᵢ<br>
+                <br>
+                Burada:<br>
+                - N: Ağaç sayısı (n_estimators = 100)<br>
+                - ŷᵢ: i. ağacın tahmini<br>
+                - ŷ: Final tahmin (tüm ağaçların ortalaması)<br>
+                <br>
+                <strong>Bootstrap Sampling:</strong><br>
+                - Her ağaç için orijinal veri setinden yerine koyarak örnekleme yapılır<br>
+                - Bazı örnekler birden fazla kez seçilir, bazıları hiç seçilmez (out-of-bag)<br>
+                <br>
+                <strong>Rastgele Özellik Seçimi:</strong><br>
+                - Her bölme için rastgele özellik alt kümesi seçilir (max_features = 'sqrt')<br>
+                - Bu, ağaçlar arası çeşitliliği artırır ve overfitting'i azaltır
+            </p>
+            
+            <h3>Tahmin Skoru Hesaplama Detayları</h3>
+            <p>
+                Her araç için tahmin skoru, modelin o aracın fiyatını ne kadar doğru tahmin edebildiğine göre hesaplanır:
+            </p>
+            <ol>
+                <li><strong>Model Eğitimi:</strong>
+                    <ul>
+                        <li>Çekirdek {core_pool_size} araç kullanılarak bir Random Forest modeli eğitilir.</li>
+                        <li>Model parametreleri: n_estimators=100, max_depth=15, min_samples_split=10, min_samples_leaf=5</li>
+                        <li>Her ağaç farklı bootstrap örneği ve rastgele özellik seçimi ile eğitilir.</li>
+                    </ul>
+                </li>
+                <li><strong>Fiyat Tahmini:</strong>
+                    <ul>
+                        <li>Eğitilen model kullanılarak test grubundaki her aracın fiyatı tahmin edilir.</li>
+                        <li>Her ağaçtan tahmin alınır ve ortalaması hesaplanır.</li>
+                        <li>Gerçek fiyat ile tahmin edilen fiyat arasındaki mutlak hata hesaplanır.</li>
+                        <li>Formül: Tahmin_Hatası = |Gerçek_Fiyat - Tahmin_Edilen_Fiyat|</li>
+                    </ul>
+                </li>
+                <li><strong>Skor Hesaplama:</strong>
+                    <ul>
+                        <li>Düşük hata = yüksek skor (daha iyi tahmin edilen araçlar daha üstte)</li>
+                        <li>Skor = -Tahmin_Hatası (negatif hata: küçükten büyüğe sıralama için)</li>
+                        <li>En yüksek skorlu araçlar = En iyi tahmin edilen araçlar</li>
+                    </ul>
+                </li>
+            </ol>
+        </div>
+    </body>
+    </html>
+    

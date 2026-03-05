@@ -1,0 +1,217 @@
+
+    <html>
+    <head>
+        <title>Rastgele Orman (Random Forest) Çekirdek Test Raporu</title>
+        <style>
+            body { font-family: Arial, sans-serif; background-color: #f4f4f4; margin: 20px; }
+            h1 { text-align: center; color: #333; }
+            h2 { color: #555; border-bottom: 2px solid #ccc; padding-bottom: 5px; }
+            h3 { color: #666; margin-top: 30px; }
+            .container { width: 90%; margin: auto; background-color: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+            table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+            th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+            th { background-color: #f0f0f0; }
+            tr:nth-child(even) { background-color: #f9f9f9; }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>Rastgele Orman (Random Forest) Çekirdek Test Raporu</h1>
+            <p><strong>Rapor Tarihi:</strong> 2025-12-20 23:04:31</p>
+            <p><strong>Çekirdek Boyutu:</strong> 200 araç (Bu araçlar kullanıcının baktığı ama ALMAYACAĞI araçlar - sadece referans)</p>
+            
+            <h2>Test Edilen 200 Aracın Model Tahmin Skorlarına Göre Sıralaması</h2>
+            <p>Çekirdek 200 araca eklendiğinde model tahmin doğruluğuna göre sıralama (en iyi tahmin edilen 20 araç gösteriliyor):</p>
+            <table>
+                <tr>
+                    <th>Sıra</th>
+                    <th>Test Edilen Araç ID</th>
+                    <th>Tahmin Skoru</th>
+                    <th>Araç Bilgisi</th>
+                </tr>
+    
+                <tr>
+                    <td>1</td>
+                    <td>394</td>
+                    <td>-26.1381</td>
+                    <td>Volkswagen Jetta (Yıl: 2019)</td>
+                </tr>
+        
+                <tr>
+                    <td>2</td>
+                    <td>214</td>
+                    <td>-31.7121</td>
+                    <td>GMC Acadia (Yıl: 2020)</td>
+                </tr>
+        
+                <tr>
+                    <td>3</td>
+                    <td>374</td>
+                    <td>-53.2308</td>
+                    <td>Acura TLX (Yıl: 2012)</td>
+                </tr>
+        
+                <tr>
+                    <td>4</td>
+                    <td>231</td>
+                    <td>-54.2026</td>
+                    <td>Honda Pilot (Yıl: 2019)</td>
+                </tr>
+        
+                <tr>
+                    <td>5</td>
+                    <td>212</td>
+                    <td>-63.5671</td>
+                    <td>GMC Yukon (Yıl: 2013)</td>
+                </tr>
+        
+                <tr>
+                    <td>6</td>
+                    <td>341</td>
+                    <td>-87.2095</td>
+                    <td>Chrysler 300 (Yıl: 2017)</td>
+                </tr>
+        
+                <tr>
+                    <td>7</td>
+                    <td>336</td>
+                    <td>-103.3267</td>
+                    <td>Volkswagen Atlas (Yıl: 2014)</td>
+                </tr>
+        
+                <tr>
+                    <td>8</td>
+                    <td>287</td>
+                    <td>-109.4401</td>
+                    <td>Tesla Model Y (Yıl: 2018)</td>
+                </tr>
+        
+                <tr>
+                    <td>9</td>
+                    <td>303</td>
+                    <td>-158.5168</td>
+                    <td>Jeep Grand Cherokee (Yıl: 2016)</td>
+                </tr>
+        
+                <tr>
+                    <td>10</td>
+                    <td>371</td>
+                    <td>-165.7766</td>
+                    <td>Volvo XC60 (Yıl: 2017)</td>
+                </tr>
+        
+                <tr>
+                    <td>11</td>
+                    <td>284</td>
+                    <td>-166.0588</td>
+                    <td>Jeep Cherokee (Yıl: 2015)</td>
+                </tr>
+        
+                <tr>
+                    <td>12</td>
+                    <td>316</td>
+                    <td>-177.2771</td>
+                    <td>Chrysler Pacifica (Yıl: 2016)</td>
+                </tr>
+        
+                <tr>
+                    <td>13</td>
+                    <td>209</td>
+                    <td>-263.0055</td>
+                    <td>Mazda CX-9 (Yıl: 2021)</td>
+                </tr>
+        
+                <tr>
+                    <td>14</td>
+                    <td>253</td>
+                    <td>-285.3795</td>
+                    <td>Lexus ES (Yıl: 2013)</td>
+                </tr>
+        
+                <tr>
+                    <td>15</td>
+                    <td>328</td>
+                    <td>-298.7961</td>
+                    <td>Jeep Compass (Yıl: 2012)</td>
+                </tr>
+        
+                <tr>
+                    <td>16</td>
+                    <td>391</td>
+                    <td>-342.4034</td>
+                    <td>Chevrolet Equinox (Yıl: 2022)</td>
+                </tr>
+        
+                <tr>
+                    <td>17</td>
+                    <td>370</td>
+                    <td>-362.7034</td>
+                    <td>Audi Q5 (Yıl: 2013)</td>
+                </tr>
+        
+                <tr>
+                    <td>18</td>
+                    <td>241</td>
+                    <td>-369.2522</td>
+                    <td>Audi A6 (Yıl: 2011)</td>
+                </tr>
+        
+                <tr>
+                    <td>19</td>
+                    <td>342</td>
+                    <td>-389.2921</td>
+                    <td>Dodge Charger (Yıl: 2017)</td>
+                </tr>
+        
+                <tr>
+                    <td>20</td>
+                    <td>281</td>
+                    <td>-395.0448</td>
+                    <td>Tesla Model 3 (Yıl: 2014)</td>
+                </tr>
+        
+            </table>
+            
+            <h3>Model Açıklaması</h3>
+            <p>
+                Bu rapor, araç fiyat tahmini için Rastgele Orman modeli kullanılarak oluşturulmuştur.
+                Rastgele orman yöntemi, birden fazla karar ağacı kullanan bir yöntem olduğundan,
+                karar ağacının yanması ve doğru çalışmaması durumunda daha doğru sonuçlar üreten bir modeldir.
+                Çekirdek grup içindeki her araç için, diğer çekirdek araçları kullanarak model eğitilmiş
+                ve her aracın tahmin doğruluğu hesaplanmıştır.
+            </p>
+            
+            <h3>Tahmin Skoru Hesaplama Detayları</h3>
+            <p>
+                Her araç için tahmin skoru, modelin o aracın fiyatını ne kadar doğru tahmin edebildiğine göre hesaplanır:
+            </p>
+            <ol>
+                <li><strong>Model Eğitimi:</strong>
+                    <ul>
+                        <li>Her araç için, diğer çekirdek araçları kullanılarak bir Rastgele Orman modeli eğitilir.</li>
+                        <li>Hedef araç eğitim verisinden çıkarılır (leave-one-out yaklaşımı).</li>
+                    </ul>
+                </li>
+                <li><strong>Fiyat Tahmini:</strong>
+                    <ul>
+                        <li>Eğitilen model kullanılarak hedef aracın fiyatı tahmin edilir.</li>
+                        <li>Gerçek fiyat ile tahmin edilen fiyat arasındaki mutlak hata hesaplanır.</li>
+                        <li>Formül: Tahmin_Hatası = |Gerçek_Fiyat - Tahmin_Edilen_Fiyat|</li>
+                    </ul>
+                </li>
+                <li><strong>Skor Hesaplama:</strong>
+                    <ul>
+                        <li>Düşük hata = yüksek skor (daha iyi tahmin edilen araçlar daha üstte)</li>
+                        <li>Skor = -Tahmin_Hatası (negatif hata: küçükten büyüğe sıralama için)</li>
+                        <li>En yüksek skorlu araçlar = En iyi tahmin edilen araçlar</li>
+                    </ul>
+                </li>
+            </ol>
+            <p>
+                <strong>Sıralama Mantığı:</strong> Araçlar tahmin doğruluğuna göre sıralanır. 
+                En iyi tahmin edilen araçlar (en düşük hata) en üstte, en kötü tahmin edilen araçlar (en yüksek hata) en altta yer alır.
+            </p>
+        </div>
+    </body>
+    </html>
+    

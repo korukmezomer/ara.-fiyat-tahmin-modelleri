@@ -1,0 +1,217 @@
+
+    <html>
+    <head>
+        <title>Rastgele Orman (Random Forest) Çekirdek Test Raporu</title>
+        <style>
+            body { font-family: Arial, sans-serif; background-color: #f4f4f4; margin: 20px; }
+            h1 { text-align: center; color: #333; }
+            h2 { color: #555; border-bottom: 2px solid #ccc; padding-bottom: 5px; }
+            h3 { color: #666; margin-top: 30px; }
+            .container { width: 90%; margin: auto; background-color: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+            table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+            th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+            th { background-color: #f0f0f0; }
+            tr:nth-child(even) { background-color: #f9f9f9; }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>Rastgele Orman (Random Forest) Çekirdek Test Raporu</h1>
+            <p><strong>Rapor Tarihi:</strong> 2025-12-20 22:41:26</p>
+            <p><strong>Çekirdek Boyutu:</strong> 2000 araç (Bu araçlar kullanıcının baktığı ama ALMAYACAĞI araçlar - sadece referans)</p>
+            
+            <h2>Test Edilen 2000 Aracın Model Tahmin Skorlarına Göre Sıralaması</h2>
+            <p>Çekirdek 2000 araca eklendiğinde model tahmin doğruluğuna göre sıralama (en iyi tahmin edilen 20 araç gösteriliyor):</p>
+            <table>
+                <tr>
+                    <th>Sıra</th>
+                    <th>Test Edilen Araç ID</th>
+                    <th>Tahmin Skoru</th>
+                    <th>Araç Bilgisi</th>
+                </tr>
+    
+                <tr>
+                    <td>1</td>
+                    <td>3277</td>
+                    <td>-0.0000</td>
+                    <td>Hyundai Santa Fe (Yıl: 2011)</td>
+                </tr>
+        
+                <tr>
+                    <td>2</td>
+                    <td>3942</td>
+                    <td>-0.0000</td>
+                    <td>Mazda Mazda3 (Yıl: 2011)</td>
+                </tr>
+        
+                <tr>
+                    <td>3</td>
+                    <td>2693</td>
+                    <td>-1.3217</td>
+                    <td>Ford Escape (Yıl: 2007)</td>
+                </tr>
+        
+                <tr>
+                    <td>4</td>
+                    <td>3219</td>
+                    <td>-1.3217</td>
+                    <td>Hyundai Elantra (Yıl: 2011)</td>
+                </tr>
+        
+                <tr>
+                    <td>5</td>
+                    <td>3767</td>
+                    <td>-2.6257</td>
+                    <td>Hyundai Elantra (Yıl: 2012)</td>
+                </tr>
+        
+                <tr>
+                    <td>6</td>
+                    <td>2228</td>
+                    <td>-3.9130</td>
+                    <td>Toyota RAV4 (Yıl: 2012)</td>
+                </tr>
+        
+                <tr>
+                    <td>7</td>
+                    <td>3622</td>
+                    <td>-4.3170</td>
+                    <td>Hyundai Tucson (Yıl: 2015)</td>
+                </tr>
+        
+                <tr>
+                    <td>8</td>
+                    <td>2103</td>
+                    <td>-4.3491</td>
+                    <td>Honda CR-V (Yıl: 2017)</td>
+                </tr>
+        
+                <tr>
+                    <td>9</td>
+                    <td>2747</td>
+                    <td>-4.3794</td>
+                    <td>BMW X3 (Yıl: 2017)</td>
+                </tr>
+        
+                <tr>
+                    <td>10</td>
+                    <td>2423</td>
+                    <td>-4.5376</td>
+                    <td>Ford Escape (Yıl: 2021)</td>
+                </tr>
+        
+                <tr>
+                    <td>11</td>
+                    <td>3037</td>
+                    <td>-4.8347</td>
+                    <td>Tesla Model 3 (Yıl: 2023)</td>
+                </tr>
+        
+                <tr>
+                    <td>12</td>
+                    <td>2926</td>
+                    <td>-5.9453</td>
+                    <td>Honda CR-V (Yıl: 2007)</td>
+                </tr>
+        
+                <tr>
+                    <td>13</td>
+                    <td>2091</td>
+                    <td>-6.0955</td>
+                    <td>Honda Civic (Yıl: 2016)</td>
+                </tr>
+        
+                <tr>
+                    <td>14</td>
+                    <td>2199</td>
+                    <td>-6.6894</td>
+                    <td>Nissan Sentra (Yıl: 2006)</td>
+                </tr>
+        
+                <tr>
+                    <td>15</td>
+                    <td>3961</td>
+                    <td>-6.9626</td>
+                    <td>Kia Sorento (Yıl: 2009)</td>
+                </tr>
+        
+                <tr>
+                    <td>16</td>
+                    <td>3764</td>
+                    <td>-7.3298</td>
+                    <td>Nissan Altima (Yıl: 2019)</td>
+                </tr>
+        
+                <tr>
+                    <td>17</td>
+                    <td>3985</td>
+                    <td>-7.8246</td>
+                    <td>Hyundai Elantra (Yıl: 2011)</td>
+                </tr>
+        
+                <tr>
+                    <td>18</td>
+                    <td>2752</td>
+                    <td>-9.7534</td>
+                    <td>Chevrolet Tahoe (Yıl: 2017)</td>
+                </tr>
+        
+                <tr>
+                    <td>19</td>
+                    <td>2872</td>
+                    <td>-10.4817</td>
+                    <td>Ford Explorer (Yıl: 2013)</td>
+                </tr>
+        
+                <tr>
+                    <td>20</td>
+                    <td>2993</td>
+                    <td>-11.3019</td>
+                    <td>Kia Sportage (Yıl: 2008)</td>
+                </tr>
+        
+            </table>
+            
+            <h3>Model Açıklaması</h3>
+            <p>
+                Bu rapor, araç fiyat tahmini için Rastgele Orman modeli kullanılarak oluşturulmuştur.
+                Rastgele orman yöntemi, birden fazla karar ağacı kullanan bir yöntem olduğundan,
+                karar ağacının yanması ve doğru çalışmaması durumunda daha doğru sonuçlar üreten bir modeldir.
+                Çekirdek grup içindeki her araç için, diğer çekirdek araçları kullanarak model eğitilmiş
+                ve her aracın tahmin doğruluğu hesaplanmıştır.
+            </p>
+            
+            <h3>Tahmin Skoru Hesaplama Detayları</h3>
+            <p>
+                Her araç için tahmin skoru, modelin o aracın fiyatını ne kadar doğru tahmin edebildiğine göre hesaplanır:
+            </p>
+            <ol>
+                <li><strong>Model Eğitimi:</strong>
+                    <ul>
+                        <li>Her araç için, diğer çekirdek araçları kullanılarak bir Rastgele Orman modeli eğitilir.</li>
+                        <li>Hedef araç eğitim verisinden çıkarılır (leave-one-out yaklaşımı).</li>
+                    </ul>
+                </li>
+                <li><strong>Fiyat Tahmini:</strong>
+                    <ul>
+                        <li>Eğitilen model kullanılarak hedef aracın fiyatı tahmin edilir.</li>
+                        <li>Gerçek fiyat ile tahmin edilen fiyat arasındaki mutlak hata hesaplanır.</li>
+                        <li>Formül: Tahmin_Hatası = |Gerçek_Fiyat - Tahmin_Edilen_Fiyat|</li>
+                    </ul>
+                </li>
+                <li><strong>Skor Hesaplama:</strong>
+                    <ul>
+                        <li>Düşük hata = yüksek skor (daha iyi tahmin edilen araçlar daha üstte)</li>
+                        <li>Skor = -Tahmin_Hatası (negatif hata: küçükten büyüğe sıralama için)</li>
+                        <li>En yüksek skorlu araçlar = En iyi tahmin edilen araçlar</li>
+                    </ul>
+                </li>
+            </ol>
+            <p>
+                <strong>Sıralama Mantığı:</strong> Araçlar tahmin doğruluğuna göre sıralanır. 
+                En iyi tahmin edilen araçlar (en düşük hata) en üstte, en kötü tahmin edilen araçlar (en yüksek hata) en altta yer alır.
+            </p>
+        </div>
+    </body>
+    </html>
+    

@@ -1,0 +1,232 @@
+
+    <html>
+    <head>
+        <title>XGBoost Çekirdek Test Raporu - Optimize Edilmiş</title>
+        <style>
+            body { font-family: Arial, sans-serif; background-color: #f4f4f4; margin: 20px; }
+            h1 { text-align: center; color: #333; }
+            h2 { color: #555; border-bottom: 2px solid #ccc; padding-bottom: 5px; }
+            h3 { color: #666; margin-top: 30px; }
+            .container { width: 90%; margin: auto; background-color: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+            table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+            th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+            th { background-color: #f0f0f0; }
+            tr:nth-child(even) { background-color: #f9f9f9; }
+            .info { background-color: #e7f3ff; padding: 15px; border-radius: 5px; margin-bottom: 20px; }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>XGBoost Çekirdek Test Raporu - Optimize Edilmiş</h1>
+            <p><strong>Rapor Tarihi:</strong> 2025-12-21 21:38:46</p>
+            <p><strong>Çekirdek Boyutu:</strong> 50000 araç</p>
+            
+            <div class="info">
+                <strong>ℹ️ Model Bilgisi:</strong><br>
+                XGBoost (Extreme Gradient Boosting) - Gradient boosting algoritmasının optimize edilmiş versiyonu<br>
+                Model eğitimi: Gradient Descent ile sıralı ağaç eğitimi<br>
+                Formül: Modelₜ = Modelₜ₋₁ + learning_rate × Treeₜ
+            </div>
+            
+            <h2>Test Edilen 50000 Aracın Model Tahmin Skorlarına Göre Sıralaması</h2>
+            <p>Çekirdek 50000 araca eklendiğinde model tahmin doğruluğuna göre sıralama (en iyi tahmin edilen 20 araç gösteriliyor):</p>
+            <table>
+                <tr>
+                    <th>Sıra</th>
+                    <th>Test Edilen Araç ID</th>
+                    <th>Tahmin Skoru</th>
+                    <th>Araç Bilgisi</th>
+                </tr>
+    
+                <tr>
+                    <td>1</td>
+                    <td>84833</td>
+                    <td>-0.0097</td>
+                    <td>BMW X5 (Yıl: 2017)</td>
+                </tr>
+        
+                <tr>
+                    <td>2</td>
+                    <td>81003</td>
+                    <td>-0.0288</td>
+                    <td>Honda CR-V (Yıl: 2024)</td>
+                </tr>
+        
+                <tr>
+                    <td>3</td>
+                    <td>62811</td>
+                    <td>-0.0637</td>
+                    <td>Honda Civic (Yıl: 2012)</td>
+                </tr>
+        
+                <tr>
+                    <td>4</td>
+                    <td>59217</td>
+                    <td>-0.1278</td>
+                    <td>Jeep Wrangler (Yıl: 2013)</td>
+                </tr>
+        
+                <tr>
+                    <td>5</td>
+                    <td>57001</td>
+                    <td>-0.1397</td>
+                    <td>Cadillac Lyriq (Yıl: 2022)</td>
+                </tr>
+        
+                <tr>
+                    <td>6</td>
+                    <td>63334</td>
+                    <td>-0.1472</td>
+                    <td>Kia Forte (Yıl: 2016)</td>
+                </tr>
+        
+                <tr>
+                    <td>7</td>
+                    <td>75359</td>
+                    <td>-0.1668</td>
+                    <td>Chrysler Pacifica (Yıl: 2014)</td>
+                </tr>
+        
+                <tr>
+                    <td>8</td>
+                    <td>54058</td>
+                    <td>-0.1697</td>
+                    <td>Chrysler 300 (Yıl: 2015)</td>
+                </tr>
+        
+                <tr>
+                    <td>9</td>
+                    <td>88563</td>
+                    <td>-0.1869</td>
+                    <td>Acura MDX (Yıl: 2012)</td>
+                </tr>
+        
+                <tr>
+                    <td>10</td>
+                    <td>72014</td>
+                    <td>-0.2085</td>
+                    <td>Cadillac Escalade (Yıl: 2013)</td>
+                </tr>
+        
+                <tr>
+                    <td>11</td>
+                    <td>85047</td>
+                    <td>-0.2179</td>
+                    <td>Kia Forte (Yıl: 2017)</td>
+                </tr>
+        
+                <tr>
+                    <td>12</td>
+                    <td>55687</td>
+                    <td>-0.2446</td>
+                    <td>GMC Acadia (Yıl: 2015)</td>
+                </tr>
+        
+                <tr>
+                    <td>13</td>
+                    <td>77995</td>
+                    <td>-0.2746</td>
+                    <td>Toyota Camry (Yıl: 2017)</td>
+                </tr>
+        
+                <tr>
+                    <td>14</td>
+                    <td>77594</td>
+                    <td>-0.2831</td>
+                    <td>Mazda CX-5 (Yıl: 2019)</td>
+                </tr>
+        
+                <tr>
+                    <td>15</td>
+                    <td>69118</td>
+                    <td>-0.2834</td>
+                    <td>Volvo XC90 (Yıl: 2025)</td>
+                </tr>
+        
+                <tr>
+                    <td>16</td>
+                    <td>89926</td>
+                    <td>-0.2941</td>
+                    <td>Honda Civic (Yıl: 2022)</td>
+                </tr>
+        
+                <tr>
+                    <td>17</td>
+                    <td>92592</td>
+                    <td>-0.3812</td>
+                    <td>Nissan Sentra (Yıl: 2022)</td>
+                </tr>
+        
+                <tr>
+                    <td>18</td>
+                    <td>60052</td>
+                    <td>-0.4235</td>
+                    <td>Subaru Impreza (Yıl: 2019)</td>
+                </tr>
+        
+                <tr>
+                    <td>19</td>
+                    <td>77141</td>
+                    <td>-0.4342</td>
+                    <td>Porsche Panamera (Yıl: 2010)</td>
+                </tr>
+        
+                <tr>
+                    <td>20</td>
+                    <td>83538</td>
+                    <td>-0.4351</td>
+                    <td>Nissan Titan (Yıl: 2015)</td>
+                </tr>
+        
+            </table>
+            
+            <h3>Model Açıklaması</h3>
+            <p>
+                Bu rapor, araç fiyat tahmini için XGBoost (Extreme Gradient Boosting) modeli kullanılarak oluşturulmuştur.
+                XGBoost, gradient boosting algoritmasının optimize edilmiş bir versiyonudur. Zayıf öğrenicileri (weak learners)
+                sıralı olarak birleştirerek güçlü bir model oluşturur. Her yeni ağaç, önceki ağaçların hatalarını düzeltmeye çalışır.
+            </p>
+            
+            <h3>XGBoost Algoritması</h3>
+            <p>
+                <strong>Gradient Boosting Mantığı:</strong><br>
+                Model₀ = Başlangıç tahmini (ortalama)<br>
+                Model₁ = Model₀ + α₁ × Tree₁<br>
+                Model₂ = Model₁ + α₂ × Tree₂<br>
+                ...<br>
+                Modelₙ = Modelₙ₋₁ + αₙ × Treeₙ<br>
+                <br>
+                Bu çalışmada: learning_rate (α) = 0.1, n_estimators = 100
+            </p>
+            
+            <h3>Tahmin Skoru Hesaplama Detayları</h3>
+            <p>
+                Her araç için tahmin skoru, modelin o aracın fiyatını ne kadar doğru tahmin edebildiğine göre hesaplanır:
+            </p>
+            <ol>
+                <li><strong>Model Eğitimi:</strong>
+                    <ul>
+                        <li>Çekirdek {core_pool_size} araç kullanılarak bir XGBoost modeli eğitilir.</li>
+                        <li>Model parametreleri: n_estimators=100, max_depth=6, learning_rate=0.1</li>
+                        <li>Validation set ile model performansı değerlendirilir (overfitting'i önlemek için)</li>
+                    </ul>
+                </li>
+                <li><strong>Fiyat Tahmini:</strong>
+                    <ul>
+                        <li>Eğitilen model kullanılarak test grubundaki her aracın fiyatı tahmin edilir.</li>
+                        <li>Gerçek fiyat ile tahmin edilen fiyat arasındaki mutlak hata hesaplanır.</li>
+                        <li>Formül: Tahmin_Hatası = |Gerçek_Fiyat - Tahmin_Edilen_Fiyat|</li>
+                    </ul>
+                </li>
+                <li><strong>Skor Hesaplama:</strong>
+                    <ul>
+                        <li>Düşük hata = yüksek skor (daha iyi tahmin edilen araçlar daha üstte)</li>
+                        <li>Skor = -Tahmin_Hatası (negatif hata: küçükten büyüğe sıralama için)</li>
+                        <li>En yüksek skorlu araçlar = En iyi tahmin edilen araçlar</li>
+                    </ul>
+                </li>
+            </ol>
+        </div>
+    </body>
+    </html>
+    

@@ -1,0 +1,702 @@
+
+    <html>
+    <head>
+        <title>Model Karşılaştırma Analizi - Çekirdek Boyut: 200</title>
+        <style>
+            body { font-family: Arial, sans-serif; background-color: #f4f4f4; margin: 20px; }
+            h1 { text-align: center; color: #333; }
+            h2 { color: #555; border-bottom: 2px solid #ccc; padding-bottom: 5px; margin-top: 30px; }
+            h3 { color: #666; margin-top: 20px; }
+            .container { width: 95%; margin: auto; background-color: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+            table { width: 100%; border-collapse: collapse; margin-top: 20px; font-size: 12px; }
+            th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+            th { background-color: #4CAF50; color: white; font-weight: bold; }
+            tr:nth-child(even) { background-color: #f9f9f9; }
+            tr:hover { background-color: #f5f5f5; }
+            .top-vehicle { background-color: #e8f5e9; padding: 15px; margin: 10px 0; border-left: 4px solid #4CAF50; }
+            .missing { color: #d32f2f; font-weight: bold; }
+            .summary-box { background-color: #e3f2fd; padding: 15px; margin: 20px 0; border-radius: 5px; }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>Model Karşılaştırma Analizi</h1>
+            <p><strong>Rapor Tarihi:</strong> 2025-12-21 16:45:59</p>
+            <p><strong>Çekirdek Grup Boyutu:</strong> 200</p>
+            
+            <h2>📊 Her Modelin 1. Sıradaki Aracı</h2>
+    
+            <div class="top-vehicle">
+                <h3>Malatya Merkezilik</h3>
+                <p><strong>Araç ID:</strong> 351</p>
+                <p><strong>Merkezilik Skoru:</strong> 240.2910</p>
+                <p><strong>Araç Bilgisi:</strong> Subaru Crosstrek (Yıl: 2017)</p>
+            </div>
+            
+            <div class="top-vehicle">
+                <h3>Karar Ağacı</h3>
+                <p><strong>Araç ID:</strong> 244</p>
+                <p><strong>Merkezilik Skoru:</strong> -258.7353</p>
+                <p><strong>Araç Bilgisi:</strong> Nissan Sentra (Yıl: 2017)</p>
+            </div>
+            
+            <div class="top-vehicle">
+                <h3>Rastgele Orman</h3>
+                <p><strong>Araç ID:</strong> 394</p>
+                <p><strong>Merkezilik Skoru:</strong> -26.1381</p>
+                <p><strong>Araç Bilgisi:</strong> Volkswagen Jetta (Yıl: 2019)</p>
+            </div>
+            
+            <div class="top-vehicle">
+                <h3>Doğrusal Regresyon</h3>
+                <p><strong>Araç ID:</strong> 277</p>
+                <p><strong>Merkezilik Skoru:</strong> -11.6014</p>
+                <p><strong>Araç Bilgisi:</strong> Nissan Altima (Yıl: 2019)</p>
+            </div>
+            
+            <div class="top-vehicle">
+                <h3>XGBoost</h3>
+                <p><strong>Araç ID:</strong> 262</p>
+                <p><strong>Merkezilik Skoru:</strong> -1.5312</p>
+                <p><strong>Araç Bilgisi:</strong> Subaru Outback (Yıl: 2014)</p>
+            </div>
+            
+            <h2>📋 İlk 20 Aracın Karşılaştırması</h2>
+            <table>
+                <tr>
+                    <th>Sıra</th>
+    
+                    <th colspan="3">Malatya Merkezilik</th>
+        
+                    <th colspan="3">Karar Ağacı</th>
+        
+                    <th colspan="3">Rastgele Orman</th>
+        
+                    <th colspan="3">Doğrusal Regresyon</th>
+        
+                    <th colspan="3">XGBoost</th>
+        
+                </tr>
+                <tr>
+                    <th></th>
+    
+                    <th>Araç ID</th>
+                    <th>Skor</th>
+                    <th>Araç Bilgisi</th>
+        
+                    <th>Araç ID</th>
+                    <th>Skor</th>
+                    <th>Araç Bilgisi</th>
+        
+                    <th>Araç ID</th>
+                    <th>Skor</th>
+                    <th>Araç Bilgisi</th>
+        
+                    <th>Araç ID</th>
+                    <th>Skor</th>
+                    <th>Araç Bilgisi</th>
+        
+                    <th>Araç ID</th>
+                    <th>Skor</th>
+                    <th>Araç Bilgisi</th>
+        
+                </tr>
+    <tr><td><strong>1</strong></td>
+                    <td>351</td>
+                    <td>240.2910</td>
+                    <td>Subaru Crosstrek (Yıl: 2017)</td>
+            
+                    <td>244</td>
+                    <td>-258.7353</td>
+                    <td>Nissan Sentra (Yıl: 2017)</td>
+            
+                    <td>394</td>
+                    <td>-26.1381</td>
+                    <td>Volkswagen Jetta (Yıl: 2019)</td>
+            
+                    <td>277</td>
+                    <td>-11.6014</td>
+                    <td>Nissan Altima (Yıl: 2019)</td>
+            
+                    <td>262</td>
+                    <td>-1.5312</td>
+                    <td>Subaru Outback (Yıl: 2014)</td>
+            </tr><tr><td><strong>2</strong></td>
+                    <td>334</td>
+                    <td>234.1506</td>
+                    <td>Lexus RX (Yıl: 2019)</td>
+            
+                    <td>275</td>
+                    <td>-277.9885</td>
+                    <td>Jeep Grand Cherokee (Yıl: 2019)</td>
+            
+                    <td>214</td>
+                    <td>-31.7121</td>
+                    <td>GMC Acadia (Yıl: 2020)</td>
+            
+                    <td>262</td>
+                    <td>-22.0696</td>
+                    <td>Subaru Outback (Yıl: 2014)</td>
+            
+                    <td>257</td>
+                    <td>-10.4088</td>
+                    <td>Honda CR-V (Yıl: 2019)</td>
+            </tr><tr><td><strong>3</strong></td>
+                    <td>270</td>
+                    <td>226.8225</td>
+                    <td>Lexus IS (Yıl: 2019)</td>
+            
+                    <td>374</td>
+                    <td>-367.7147</td>
+                    <td>Acura TLX (Yıl: 2012)</td>
+            
+                    <td>374</td>
+                    <td>-53.2308</td>
+                    <td>Acura TLX (Yıl: 2012)</td>
+            
+                    <td>254</td>
+                    <td>-53.0579</td>
+                    <td>BMW X5 (Yıl: 2022)</td>
+            
+                    <td>235</td>
+                    <td>-15.6150</td>
+                    <td>Jeep Grand Cherokee (Yıl: 2021)</td>
+            </tr><tr><td><strong>4</strong></td>
+                    <td>303</td>
+                    <td>224.8597</td>
+                    <td>Jeep Grand Cherokee (Yıl: 2016)</td>
+            
+                    <td>310</td>
+                    <td>-497.6539</td>
+                    <td>Cadillac XT5 (Yıl: 2013)</td>
+            
+                    <td>231</td>
+                    <td>-54.2026</td>
+                    <td>Honda Pilot (Yıl: 2019)</td>
+            
+                    <td>316</td>
+                    <td>-72.5140</td>
+                    <td>Chrysler Pacifica (Yıl: 2016)</td>
+            
+                    <td>384</td>
+                    <td>-34.9013</td>
+                    <td>Cadillac Lyriq (Yıl: 2020)</td>
+            </tr><tr><td><strong>5</strong></td>
+                    <td>352</td>
+                    <td>222.5318</td>
+                    <td>Nissan Altima (Yıl: 2017)</td>
+            
+                    <td>337</td>
+                    <td>-521.4653</td>
+                    <td>Chevrolet Camaro (Yıl: 2015)</td>
+            
+                    <td>212</td>
+                    <td>-63.5671</td>
+                    <td>GMC Yukon (Yıl: 2013)</td>
+            
+                    <td>292</td>
+                    <td>-74.4318</td>
+                    <td>Hyundai Sonata (Yıl: 2016)</td>
+            
+                    <td>342</td>
+                    <td>-82.5667</td>
+                    <td>Dodge Charger (Yıl: 2017)</td>
+            </tr><tr><td><strong>6</strong></td>
+                    <td>279</td>
+                    <td>220.9486</td>
+                    <td>Chevrolet Silverado (Yıl: 2019)</td>
+            
+                    <td>241</td>
+                    <td>-652.7747</td>
+                    <td>Audi A6 (Yıl: 2011)</td>
+            
+                    <td>341</td>
+                    <td>-87.2095</td>
+                    <td>Chrysler 300 (Yıl: 2017)</td>
+            
+                    <td>393</td>
+                    <td>-94.6472</td>
+                    <td>Chrysler 300 (Yıl: 2013)</td>
+            
+                    <td>290</td>
+                    <td>-87.4725</td>
+                    <td>Honda Pilot (Yıl: 2011)</td>
+            </tr><tr><td><strong>7</strong></td>
+                    <td>399</td>
+                    <td>219.0005</td>
+                    <td>Dodge Durango (Yıl: 2017)</td>
+            
+                    <td>349</td>
+                    <td>-745.5447</td>
+                    <td>Chrysler Pacifica (Yıl: 2015)</td>
+            
+                    <td>336</td>
+                    <td>-103.3267</td>
+                    <td>Volkswagen Atlas (Yıl: 2014)</td>
+            
+                    <td>324</td>
+                    <td>-164.7384</td>
+                    <td>Volvo S60 (Yıl: 2013)</td>
+            
+                    <td>368</td>
+                    <td>-93.2186</td>
+                    <td>Volkswagen Tiguan (Yıl: 2019)</td>
+            </tr><tr><td><strong>8</strong></td>
+                    <td>345</td>
+                    <td>218.3218</td>
+                    <td>Ford Explorer (Yıl: 2016)</td>
+            
+                    <td>316</td>
+                    <td>-798.6853</td>
+                    <td>Chrysler Pacifica (Yıl: 2016)</td>
+            
+                    <td>287</td>
+                    <td>-109.4401</td>
+                    <td>Tesla Model Y (Yıl: 2018)</td>
+            
+                    <td>388</td>
+                    <td>-173.0221</td>
+                    <td>Volvo XC60 (Yıl: 2016)</td>
+            
+                    <td>341</td>
+                    <td>-97.8312</td>
+                    <td>Chrysler 300 (Yıl: 2017)</td>
+            </tr><tr><td><strong>9</strong></td>
+                    <td>362</td>
+                    <td>218.0268</td>
+                    <td>Jeep Cherokee (Yıl: 2019)</td>
+            
+                    <td>335</td>
+                    <td>-1096.3115</td>
+                    <td>Ford Explorer (Yıl: 2018)</td>
+            
+                    <td>303</td>
+                    <td>-158.5168</td>
+                    <td>Jeep Grand Cherokee (Yıl: 2016)</td>
+            
+                    <td>211</td>
+                    <td>-202.2544</td>
+                    <td>Volvo XC90 (Yıl: 2019)</td>
+            
+                    <td>316</td>
+                    <td>-109.7498</td>
+                    <td>Chrysler Pacifica (Yıl: 2016)</td>
+            </tr><tr><td><strong>10</strong></td>
+                    <td>372</td>
+                    <td>216.7327</td>
+                    <td>Acura MDX (Yıl: 2015)</td>
+            
+                    <td>214</td>
+                    <td>-1224.6813</td>
+                    <td>GMC Acadia (Yıl: 2020)</td>
+            
+                    <td>371</td>
+                    <td>-165.7766</td>
+                    <td>Volvo XC60 (Yıl: 2017)</td>
+            
+                    <td>383</td>
+                    <td>-206.4257</td>
+                    <td>Jeep Cherokee (Yıl: 2020)</td>
+            
+                    <td>287</td>
+                    <td>-114.9564</td>
+                    <td>Tesla Model Y (Yıl: 2018)</td>
+            </tr><tr><td><strong>11</strong></td>
+                    <td>384</td>
+                    <td>215.0295</td>
+                    <td>Cadillac Lyriq (Yıl: 2020)</td>
+            
+                    <td>393</td>
+                    <td>-1268.0847</td>
+                    <td>Chrysler 300 (Yıl: 2013)</td>
+            
+                    <td>284</td>
+                    <td>-166.0588</td>
+                    <td>Jeep Cherokee (Yıl: 2015)</td>
+            
+                    <td>377</td>
+                    <td>-207.1581</td>
+                    <td>Jeep Wrangler (Yıl: 2017)</td>
+            
+                    <td>255</td>
+                    <td>-147.4437</td>
+                    <td>Kia Telluride (Yıl: 2022)</td>
+            </tr><tr><td><strong>12</strong></td>
+                    <td>288</td>
+                    <td>213.5780</td>
+                    <td>Kia Forte (Yıl: 2017)</td>
+            
+                    <td>391</td>
+                    <td>-1380.1187</td>
+                    <td>Chevrolet Equinox (Yıl: 2022)</td>
+            
+                    <td>316</td>
+                    <td>-177.2771</td>
+                    <td>Chrysler Pacifica (Yıl: 2016)</td>
+            
+                    <td>281</td>
+                    <td>-225.8392</td>
+                    <td>Tesla Model 3 (Yıl: 2014)</td>
+            
+                    <td>394</td>
+                    <td>-157.7421</td>
+                    <td>Volkswagen Jetta (Yıl: 2019)</td>
+            </tr><tr><td><strong>13</strong></td>
+                    <td>360</td>
+                    <td>213.0687</td>
+                    <td>Kia Sorento (Yıl: 2019)</td>
+            
+                    <td>317</td>
+                    <td>-1435.6685</td>
+                    <td>Dodge Challenger (Yıl: 2019)</td>
+            
+                    <td>209</td>
+                    <td>-263.0055</td>
+                    <td>Mazda CX-9 (Yıl: 2021)</td>
+            
+                    <td>246</td>
+                    <td>-232.4833</td>
+                    <td>Kia Optima (Yıl: 2017)</td>
+            
+                    <td>363</td>
+                    <td>-160.7560</td>
+                    <td>Ford Mustang (Yıl: 2009)</td>
+            </tr><tr><td><strong>14</strong></td>
+                    <td>315</td>
+                    <td>211.0508</td>
+                    <td>Tesla Model Y (Yıl: 2019)</td>
+            
+                    <td>396</td>
+                    <td>-1482.8215</td>
+                    <td>Lexus RX (Yıl: 2015)</td>
+            
+                    <td>253</td>
+                    <td>-285.3795</td>
+                    <td>Lexus ES (Yıl: 2013)</td>
+            
+                    <td>283</td>
+                    <td>-265.6589</td>
+                    <td>Land Rover Range Rover (Yıl: 2014)</td>
+            
+                    <td>258</td>
+                    <td>-164.1571</td>
+                    <td>Nissan Sentra (Yıl: 2014)</td>
+            </tr><tr><td><strong>15</strong></td>
+                    <td>204</td>
+                    <td>211.0300</td>
+                    <td>Honda Odyssey (Yıl: 2017)</td>
+            
+                    <td>299</td>
+                    <td>-1688.6447</td>
+                    <td>Volvo XC90 (Yıl: 2014)</td>
+            
+                    <td>328</td>
+                    <td>-298.7961</td>
+                    <td>Jeep Compass (Yıl: 2012)</td>
+            
+                    <td>244</td>
+                    <td>-271.6144</td>
+                    <td>Nissan Sentra (Yıl: 2017)</td>
+            
+                    <td>234</td>
+                    <td>-179.9902</td>
+                    <td>Subaru Outback (Yıl: 2012)</td>
+            </tr><tr><td><strong>16</strong></td>
+                    <td>394</td>
+                    <td>210.0691</td>
+                    <td>Volkswagen Jetta (Yıl: 2019)</td>
+            
+                    <td>280</td>
+                    <td>-1755.6513</td>
+                    <td>Ram 2500 (Yıl: 2020)</td>
+            
+                    <td>391</td>
+                    <td>-342.4034</td>
+                    <td>Chevrolet Equinox (Yıl: 2022)</td>
+            
+                    <td>204</td>
+                    <td>-298.3874</td>
+                    <td>Honda Odyssey (Yıl: 2017)</td>
+            
+                    <td>228</td>
+                    <td>-189.4089</td>
+                    <td>Hyundai Santa Fe (Yıl: 2014)</td>
+            </tr><tr><td><strong>17</strong></td>
+                    <td>359</td>
+                    <td>209.9452</td>
+                    <td>Volvo V60 (Yıl: 2019)</td>
+            
+                    <td>399</td>
+                    <td>-1783.1061</td>
+                    <td>Dodge Durango (Yıl: 2017)</td>
+            
+                    <td>370</td>
+                    <td>-362.7034</td>
+                    <td>Audi Q5 (Yıl: 2013)</td>
+            
+                    <td>305</td>
+                    <td>-344.9667</td>
+                    <td>Toyota Highlander (Yıl: 2020)</td>
+            
+                    <td>225</td>
+                    <td>-217.2882</td>
+                    <td>Dodge Challenger (Yıl: 2013)</td>
+            </tr><tr><td><strong>18</strong></td>
+                    <td>398</td>
+                    <td>209.8678</td>
+                    <td>Mercedes-Benz C-Class (Yıl: 2019)</td>
+            
+                    <td>339</td>
+                    <td>-1811.5713</td>
+                    <td>Volkswagen Jetta (Yıl: 2023)</td>
+            
+                    <td>241</td>
+                    <td>-369.2522</td>
+                    <td>Audi A6 (Yıl: 2011)</td>
+            
+                    <td>313</td>
+                    <td>-347.6207</td>
+                    <td>Kia Forte (Yıl: 2015)</td>
+            
+                    <td>319</td>
+                    <td>-221.9520</td>
+                    <td>Kia Sorento (Yıl: 2018)</td>
+            </tr><tr><td><strong>19</strong></td>
+                    <td>231</td>
+                    <td>209.7306</td>
+                    <td>Honda Pilot (Yıl: 2019)</td>
+            
+                    <td>350</td>
+                    <td>-1833.9087</td>
+                    <td>Nissan Altima (Yıl: 2023)</td>
+            
+                    <td>342</td>
+                    <td>-389.2921</td>
+                    <td>Dodge Charger (Yıl: 2017)</td>
+            
+                    <td>308</td>
+                    <td>-359.5947</td>
+                    <td>Kia Telluride (Yıl: 2019)</td>
+            
+                    <td>239</td>
+                    <td>-237.1503</td>
+                    <td>Ford Escape (Yıl: 2010)</td>
+            </tr><tr><td><strong>20</strong></td>
+                    <td>284</td>
+                    <td>209.3642</td>
+                    <td>Jeep Cherokee (Yıl: 2015)</td>
+            
+                    <td>348</td>
+                    <td>-1961.1715</td>
+                    <td>Jeep Compass (Yıl: 2017)</td>
+            
+                    <td>281</td>
+                    <td>-395.0448</td>
+                    <td>Tesla Model 3 (Yıl: 2014)</td>
+            
+                    <td>217</td>
+                    <td>-372.5746</td>
+                    <td>Chrysler 300 (Yıl: 2016)</td>
+            
+                    <td>201</td>
+                    <td>-292.1777</td>
+                    <td>Honda CR-V (Yıl: 2012)</td>
+            </tr>
+            </table>
+            
+            <h2>📈 Model Uyumu Analizi</h2>
+            <div class="summary-box">
+    
+                <h3>En Çok Modelde Görünen Araçlar (İlk 20'de)</h3>
+                <table>
+                    <tr>
+                        <th>Araç ID</th>
+                        <th>Kaç Modelde Göründü</th>
+                        <th>Hangi Modeller</th>
+                        <th>Araç Bilgisi</th>
+                        <th>Ortalama Skor</th>
+                    </tr>
+    
+                    <tr>
+                        <td><strong>316</strong></td>
+                        <td>4/5</td>
+                        <td>Karar Ağacı, Rastgele Orman, Doğrusal Regresyon, XGBoost</td>
+                        <td>Chrysler Pacifica (Yıl: 2016)</td>
+                        <td>-289.5565</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>394</strong></td>
+                        <td>3/5</td>
+                        <td>Malatya Merkezilik, Rastgele Orman, XGBoost</td>
+                        <td>Volkswagen Jetta (Yıl: 2019)</td>
+                        <td>8.7296</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>303</strong></td>
+                        <td>2/5</td>
+                        <td>Malatya Merkezilik, Rastgele Orman</td>
+                        <td>Jeep Grand Cherokee (Yıl: 2016)</td>
+                        <td>33.1715</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>399</strong></td>
+                        <td>2/5</td>
+                        <td>Malatya Merkezilik, Karar Ağacı</td>
+                        <td>Dodge Durango (Yıl: 2017)</td>
+                        <td>-782.0528</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>384</strong></td>
+                        <td>2/5</td>
+                        <td>Malatya Merkezilik, XGBoost</td>
+                        <td>Cadillac Lyriq (Yıl: 2020)</td>
+                        <td>90.0641</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>204</strong></td>
+                        <td>2/5</td>
+                        <td>Malatya Merkezilik, Doğrusal Regresyon</td>
+                        <td>Honda Odyssey (Yıl: 2017)</td>
+                        <td>-43.6787</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>231</strong></td>
+                        <td>2/5</td>
+                        <td>Malatya Merkezilik, Rastgele Orman</td>
+                        <td>Honda Pilot (Yıl: 2019)</td>
+                        <td>77.7640</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>284</strong></td>
+                        <td>2/5</td>
+                        <td>Malatya Merkezilik, Rastgele Orman</td>
+                        <td>Jeep Cherokee (Yıl: 2015)</td>
+                        <td>21.6527</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>244</strong></td>
+                        <td>2/5</td>
+                        <td>Karar Ağacı, Doğrusal Regresyon</td>
+                        <td>Nissan Sentra (Yıl: 2017)</td>
+                        <td>-265.1748</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>374</strong></td>
+                        <td>2/5</td>
+                        <td>Karar Ağacı, Rastgele Orman</td>
+                        <td>Acura TLX (Yıl: 2012)</td>
+                        <td>-210.4728</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>241</strong></td>
+                        <td>2/5</td>
+                        <td>Karar Ağacı, Rastgele Orman</td>
+                        <td>Audi A6 (Yıl: 2011)</td>
+                        <td>-511.0135</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>214</strong></td>
+                        <td>2/5</td>
+                        <td>Karar Ağacı, Rastgele Orman</td>
+                        <td>GMC Acadia (Yıl: 2020)</td>
+                        <td>-628.1967</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>393</strong></td>
+                        <td>2/5</td>
+                        <td>Karar Ağacı, Doğrusal Regresyon</td>
+                        <td>Chrysler 300 (Yıl: 2013)</td>
+                        <td>-681.3660</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>391</strong></td>
+                        <td>2/5</td>
+                        <td>Karar Ağacı, Rastgele Orman</td>
+                        <td>Chevrolet Equinox (Yıl: 2022)</td>
+                        <td>-861.2610</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>341</strong></td>
+                        <td>2/5</td>
+                        <td>Rastgele Orman, XGBoost</td>
+                        <td>Chrysler 300 (Yıl: 2017)</td>
+                        <td>-92.5204</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>287</strong></td>
+                        <td>2/5</td>
+                        <td>Rastgele Orman, XGBoost</td>
+                        <td>Tesla Model Y (Yıl: 2018)</td>
+                        <td>-112.1983</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>342</strong></td>
+                        <td>2/5</td>
+                        <td>Rastgele Orman, XGBoost</td>
+                        <td>Dodge Charger (Yıl: 2017)</td>
+                        <td>-235.9294</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>281</strong></td>
+                        <td>2/5</td>
+                        <td>Rastgele Orman, Doğrusal Regresyon</td>
+                        <td>Tesla Model 3 (Yıl: 2014)</td>
+                        <td>-310.4420</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>262</strong></td>
+                        <td>2/5</td>
+                        <td>Doğrusal Regresyon, XGBoost</td>
+                        <td>Subaru Outback (Yıl: 2014)</td>
+                        <td>-11.8004</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>351</strong></td>
+                        <td>1/5</td>
+                        <td>Malatya Merkezilik</td>
+                        <td>Subaru Crosstrek (Yıl: 2017)</td>
+                        <td>240.2910</td>
+                    </tr>
+        
+                </table>
+            </div>
+    
+            <h2>📝 Açıklama</h2>
+            <div class="summary-box">
+                <p>
+                    Bu rapor, farklı makine öğrenmesi modellerinin çekirdek grup içindeki en merkezi araçları
+                    nasıl belirlediğini karşılaştırmaktadır. Her model, aynı çekirdek grup için analiz yapmış
+                    ve araçları merkezilik skorlarına göre sıralamıştır.
+                </p>
+                <p>
+                    <strong>Analiz Metrikleri:</strong>
+                </p>
+                <ul>
+                    <li><strong>1. Sıradaki Araç:</strong> Her modelin en merkezi bulduğu araç</li>
+                    <li><strong>İlk {top_n_table} Karşılaştırması:</strong> Her modelin ilk {top_n_table} sıradaki araçları</li>
+                    <li><strong>Model Uyumu:</strong> Hangi araçların birden fazla modelde üst sıralarda yer aldığı</li>
+                </ul>
+            </div>
+        </div>
+    </body>
+    </html>
+    

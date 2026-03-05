@@ -1,0 +1,217 @@
+
+    <html>
+    <head>
+        <title>XGBoost Çekirdek Test Raporu</title>
+        <style>
+            body { font-family: Arial, sans-serif; background-color: #f4f4f4; margin: 20px; }
+            h1 { text-align: center; color: #333; }
+            h2 { color: #555; border-bottom: 2px solid #ccc; padding-bottom: 5px; }
+            h3 { color: #666; margin-top: 30px; }
+            .container { width: 90%; margin: auto; background-color: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+            table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+            th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+            th { background-color: #f0f0f0; }
+            tr:nth-child(even) { background-color: #f9f9f9; }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>XGBoost Çekirdek Test Raporu</h1>
+            <p><strong>Rapor Tarihi:</strong> 2025-12-21 16:35:03</p>
+            <p><strong>Çekirdek Boyutu:</strong> 30 araç (Bu araçlar kullanıcının baktığı ama ALMAYACAĞI araçlar - sadece referans)</p>
+            
+            <h2>Test Edilen 30 Aracın Model Tahmin Skorlarına Göre Sıralaması</h2>
+            <p>Çekirdek 30 araca eklendiğinde model tahmin doğruluğuna göre sıralama (en iyi tahmin edilen 20 araç gösteriliyor):</p>
+            <table>
+                <tr>
+                    <th>Sıra</th>
+                    <th>Test Edilen Araç ID</th>
+                    <th>Tahmin Skoru</th>
+                    <th>Araç Bilgisi</th>
+                    </tr>
+    
+                <tr>
+                    <td>1</td>
+                    <td>44</td>
+                    <td>-1301.6217</td>
+                    <td>Porsche Panamera (Yıl: 2012)</td>
+                </tr>
+        
+                <tr>
+                    <td>2</td>
+                    <td>39</td>
+                    <td>-1319.9072</td>
+                    <td>Jeep Grand Cherokee (Yıl: 2020)</td>
+                </tr>
+        
+                <tr>
+                    <td>3</td>
+                    <td>31</td>
+                    <td>-1349.0388</td>
+                    <td>Ford Mustang (Yıl: 2018)</td>
+                </tr>
+        
+                <tr>
+                    <td>4</td>
+                    <td>53</td>
+                    <td>-1427.0104</td>
+                    <td>Jeep Cherokee (Yıl: 2020)</td>
+                </tr>
+        
+                <tr>
+                    <td>5</td>
+                    <td>34</td>
+                    <td>-1695.2958</td>
+                    <td>Kia Forte (Yıl: 2020)</td>
+                </tr>
+        
+                <tr>
+                    <td>6</td>
+                    <td>42</td>
+                    <td>-1797.0548</td>
+                    <td>Chevrolet Malibu (Yıl: 2018)</td>
+                </tr>
+        
+                <tr>
+                    <td>7</td>
+                    <td>52</td>
+                    <td>-2385.3836</td>
+                    <td>Mazda Mazda3 (Yıl: 2019)</td>
+                </tr>
+        
+                <tr>
+                    <td>8</td>
+                    <td>55</td>
+                    <td>-2782.3010</td>
+                    <td>Chrysler 300 (Yıl: 2010)</td>
+                </tr>
+        
+                <tr>
+                    <td>9</td>
+                    <td>56</td>
+                    <td>-2947.0800</td>
+                    <td>Nissan Pathfinder (Yıl: 2020)</td>
+                </tr>
+        
+                <tr>
+                    <td>10</td>
+                    <td>57</td>
+                    <td>-3118.6463</td>
+                    <td>Porsche Macan (Yıl: 2011)</td>
+                </tr>
+        
+                <tr>
+                    <td>11</td>
+                    <td>36</td>
+                    <td>-3334.5051</td>
+                    <td>Mazda Mazda3 (Yıl: 2014)</td>
+                </tr>
+        
+                <tr>
+                    <td>12</td>
+                    <td>43</td>
+                    <td>-3546.6984</td>
+                    <td>Chrysler Pacifica (Yıl: 2025)</td>
+                </tr>
+        
+                <tr>
+                    <td>13</td>
+                    <td>40</td>
+                    <td>-4165.6522</td>
+                    <td>Mazda Mazda6 (Yıl: 2016)</td>
+                </tr>
+        
+                <tr>
+                    <td>14</td>
+                    <td>54</td>
+                    <td>-4544.7456</td>
+                    <td>Lexus IS (Yıl: 2017)</td>
+                </tr>
+        
+                <tr>
+                    <td>15</td>
+                    <td>30</td>
+                    <td>-4552.4834</td>
+                    <td>Ford Explorer (Yıl: 2013)</td>
+                </tr>
+        
+                <tr>
+                    <td>16</td>
+                    <td>50</td>
+                    <td>-5697.3750</td>
+                    <td>Kia Sorento (Yıl: 2014)</td>
+                </tr>
+        
+                <tr>
+                    <td>17</td>
+                    <td>35</td>
+                    <td>-6143.3664</td>
+                    <td>Chevrolet Equinox (Yıl: 2018)</td>
+                </tr>
+        
+                <tr>
+                    <td>18</td>
+                    <td>47</td>
+                    <td>-6762.3447</td>
+                    <td>Subaru Crosstrek (Yıl: 2012)</td>
+                </tr>
+        
+                <tr>
+                    <td>19</td>
+                    <td>46</td>
+                    <td>-6874.1045</td>
+                    <td>Cadillac XT5 (Yıl: 2015)</td>
+                </tr>
+        
+                <tr>
+                    <td>20</td>
+                    <td>49</td>
+                    <td>-7389.0534</td>
+                    <td>Audi A6 (Yıl: 2019)</td>
+                </tr>
+        
+            </table>
+            
+            <h3>Model Açıklaması</h3>
+            <p>
+                Bu rapor, araç fiyat tahmini için XGBoost modeli kullanılarak oluşturulmuştur.
+                XGBoost yöntemi, rastgele orman gibi tüm detayları değerlendirmek için kullanılan
+                gelişmiş bir gradient boosting yöntemidir. Çekirdek grup içindeki her araç için,
+                diğer çekirdek araçları kullanarak model eğitilmiş ve her aracın tahmin doğruluğu
+                hesaplanmıştır.
+            </p>
+            
+            <h3>Tahmin Skoru Hesaplama Detayları</h3>
+            <p>
+                Her araç için tahmin skoru, modelin o aracın fiyatını ne kadar doğru tahmin edebildiğine göre hesaplanır:
+            </p>
+            <ol>
+                <li><strong>Model Eğitimi:</strong>
+                    <ul>
+                        <li>Her araç için, diğer çekirdek araçları kullanılarak bir XGBoost modeli eğitilir.</li>
+                        <li>Hedef araç eğitim verisinden çıkarılır (leave-one-out yaklaşımı).</li>
+                    </ul>
+                </li>
+                <li><strong>Fiyat Tahmini:</strong>
+                    <ul>
+                        <li>Eğitilen model kullanılarak hedef aracın fiyatı tahmin edilir.</li>
+                        <li>Gerçek fiyat ile tahmin edilen fiyat arasındaki mutlak hata hesaplanır.</li>
+                        <li>Formül: Tahmin_Hatası = |Gerçek_Fiyat - Tahmin_Edilen_Fiyat|</li>
+                    </ul>
+                </li>
+                <li><strong>Skor Hesaplama:</strong>
+                    <ul>
+                        <li>Düşük hata = yüksek skor (daha iyi tahmin edilen araçlar daha üstte)</li>
+                        <li>Skor = -Tahmin_Hatası (negatif hata: küçükten büyüğe sıralama için)</li>
+                        <li>En yüksek skorlu araçlar = En iyi tahmin edilen araçlar</li>
+                    </ul>
+                </li>
+            </ol>
+            <p>
+                <strong>Sıralama Mantığı:</strong> Araçlar tahmin doğruluğuna göre sıralanır. 
+                En iyi tahmin edilen araçlar (en düşük hata) en üstte, en kötü tahmin edilen araçlar (en yüksek hata) en altta yer alır.
+            </p>
+        </div>
+    </body>
+    </html>
+    

@@ -1,0 +1,702 @@
+
+    <html>
+    <head>
+        <title>Model Karşılaştırma Analizi - Çekirdek Boyut: 50</title>
+        <style>
+            body { font-family: Arial, sans-serif; background-color: #f4f4f4; margin: 20px; }
+            h1 { text-align: center; color: #333; }
+            h2 { color: #555; border-bottom: 2px solid #ccc; padding-bottom: 5px; margin-top: 30px; }
+            h3 { color: #666; margin-top: 20px; }
+            .container { width: 95%; margin: auto; background-color: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+            table { width: 100%; border-collapse: collapse; margin-top: 20px; font-size: 12px; }
+            th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+            th { background-color: #4CAF50; color: white; font-weight: bold; }
+            tr:nth-child(even) { background-color: #f9f9f9; }
+            tr:hover { background-color: #f5f5f5; }
+            .top-vehicle { background-color: #e8f5e9; padding: 15px; margin: 10px 0; border-left: 4px solid #4CAF50; }
+            .missing { color: #d32f2f; font-weight: bold; }
+            .summary-box { background-color: #e3f2fd; padding: 15px; margin: 20px 0; border-radius: 5px; }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>Model Karşılaştırma Analizi</h1>
+            <p><strong>Rapor Tarihi:</strong> 2025-12-21 16:41:38</p>
+            <p><strong>Çekirdek Grup Boyutu:</strong> 50</p>
+            
+            <h2>📊 Her Modelin 1. Sıradaki Aracı</h2>
+    
+            <div class="top-vehicle">
+                <h3>Malatya Merkezilik</h3>
+                <p><strong>Araç ID:</strong> 86</p>
+                <p><strong>Merkezilik Skoru:</strong> 60.6698</p>
+                <p><strong>Araç Bilgisi:</strong> Ford F-150 (Yıl: 2019)</p>
+            </div>
+            
+            <div class="top-vehicle">
+                <h3>Karar Ağacı</h3>
+                <p><strong>Araç ID:</strong> 84</p>
+                <p><strong>Merkezilik Skoru:</strong> -410.8644</p>
+                <p><strong>Araç Bilgisi:</strong> Audi R8 (Yıl: 2013)</p>
+            </div>
+            
+            <div class="top-vehicle">
+                <h3>Rastgele Orman</h3>
+                <p><strong>Araç ID:</strong> 77</p>
+                <p><strong>Merkezilik Skoru:</strong> -437.3825</p>
+                <p><strong>Araç Bilgisi:</strong> Toyota Corolla (Yıl: 2017)</p>
+            </div>
+            
+            <div class="top-vehicle">
+                <h3>Doğrusal Regresyon</h3>
+                <p><strong>Araç ID:</strong> 94</p>
+                <p><strong>Merkezilik Skoru:</strong> -36.5821</p>
+                <p><strong>Araç Bilgisi:</strong> Nissan Rogue (Yıl: 2018)</p>
+            </div>
+            
+            <div class="top-vehicle">
+                <h3>XGBoost</h3>
+                <p><strong>Araç ID:</strong> 93</p>
+                <p><strong>Merkezilik Skoru:</strong> -50.7370</p>
+                <p><strong>Araç Bilgisi:</strong> Tesla Model 3 (Yıl: 2015)</p>
+            </div>
+            
+            <h2>📋 İlk 20 Aracın Karşılaştırması</h2>
+            <table>
+                <tr>
+                    <th>Sıra</th>
+    
+                    <th colspan="3">Malatya Merkezilik</th>
+        
+                    <th colspan="3">Karar Ağacı</th>
+        
+                    <th colspan="3">Rastgele Orman</th>
+        
+                    <th colspan="3">Doğrusal Regresyon</th>
+        
+                    <th colspan="3">XGBoost</th>
+        
+                </tr>
+                <tr>
+                    <th></th>
+    
+                    <th>Araç ID</th>
+                    <th>Skor</th>
+                    <th>Araç Bilgisi</th>
+        
+                    <th>Araç ID</th>
+                    <th>Skor</th>
+                    <th>Araç Bilgisi</th>
+        
+                    <th>Araç ID</th>
+                    <th>Skor</th>
+                    <th>Araç Bilgisi</th>
+        
+                    <th>Araç ID</th>
+                    <th>Skor</th>
+                    <th>Araç Bilgisi</th>
+        
+                    <th>Araç ID</th>
+                    <th>Skor</th>
+                    <th>Araç Bilgisi</th>
+        
+                </tr>
+    <tr><td><strong>1</strong></td>
+                    <td>86</td>
+                    <td>60.6698</td>
+                    <td>Ford F-150 (Yıl: 2019)</td>
+            
+                    <td>84</td>
+                    <td>-410.8644</td>
+                    <td>Audi R8 (Yıl: 2013)</td>
+            
+                    <td>77</td>
+                    <td>-437.3825</td>
+                    <td>Toyota Corolla (Yıl: 2017)</td>
+            
+                    <td>94</td>
+                    <td>-36.5821</td>
+                    <td>Nissan Rogue (Yıl: 2018)</td>
+            
+                    <td>93</td>
+                    <td>-50.7370</td>
+                    <td>Tesla Model 3 (Yıl: 2015)</td>
+            </tr><tr><td><strong>2</strong></td>
+                    <td>82</td>
+                    <td>58.6463</td>
+                    <td>Toyota Camry (Yıl: 2017)</td>
+            
+                    <td>98</td>
+                    <td>-533.8939</td>
+                    <td>Lexus ES (Yıl: 2018)</td>
+            
+                    <td>87</td>
+                    <td>-504.2813</td>
+                    <td>BMW X5 (Yıl: 2017)</td>
+            
+                    <td>86</td>
+                    <td>-253.9892</td>
+                    <td>Ford F-150 (Yıl: 2019)</td>
+            
+                    <td>64</td>
+                    <td>-103.4845</td>
+                    <td>Dodge Durango (Yıl: 2021)</td>
+            </tr><tr><td><strong>3</strong></td>
+                    <td>74</td>
+                    <td>55.7059</td>
+                    <td>Toyota Camry (Yıl: 2015)</td>
+            
+                    <td>78</td>
+                    <td>-939.5161</td>
+                    <td>Cadillac Lyriq (Yıl: 2018)</td>
+            
+                    <td>68</td>
+                    <td>-506.2109</td>
+                    <td>Volkswagen Tiguan (Yıl: 2018)</td>
+            
+                    <td>68</td>
+                    <td>-278.5116</td>
+                    <td>Volkswagen Tiguan (Yıl: 2018)</td>
+            
+                    <td>55</td>
+                    <td>-155.4133</td>
+                    <td>Chrysler 300 (Yıl: 2010)</td>
+            </tr><tr><td><strong>4</strong></td>
+                    <td>81</td>
+                    <td>55.2890</td>
+                    <td>Toyota RAV4 (Yıl: 2017)</td>
+            
+                    <td>93</td>
+                    <td>-1050.0056</td>
+                    <td>Tesla Model 3 (Yıl: 2015)</td>
+            
+                    <td>82</td>
+                    <td>-545.8288</td>
+                    <td>Toyota Camry (Yıl: 2017)</td>
+            
+                    <td>58</td>
+                    <td>-345.2371</td>
+                    <td>Porsche Panamera (Yıl: 2019)</td>
+            
+                    <td>65</td>
+                    <td>-288.7563</td>
+                    <td>Nissan Titan (Yıl: 2019)</td>
+            </tr><tr><td><strong>5</strong></td>
+                    <td>68</td>
+                    <td>55.0194</td>
+                    <td>Volkswagen Tiguan (Yıl: 2018)</td>
+            
+                    <td>68</td>
+                    <td>-1201.1644</td>
+                    <td>Volkswagen Tiguan (Yıl: 2018)</td>
+            
+                    <td>83</td>
+                    <td>-652.5601</td>
+                    <td>Chrysler 300 (Yıl: 2015)</td>
+            
+                    <td>92</td>
+                    <td>-359.1421</td>
+                    <td>Lexus RX (Yıl: 2017)</td>
+            
+                    <td>96</td>
+                    <td>-311.3539</td>
+                    <td>GMC Acadia (Yıl: 2013)</td>
+            </tr><tr><td><strong>6</strong></td>
+                    <td>54</td>
+                    <td>54.9099</td>
+                    <td>Lexus IS (Yıl: 2017)</td>
+            
+                    <td>87</td>
+                    <td>-1284.3561</td>
+                    <td>BMW X5 (Yıl: 2017)</td>
+            
+                    <td>53</td>
+                    <td>-715.0571</td>
+                    <td>Jeep Cherokee (Yıl: 2020)</td>
+            
+                    <td>91</td>
+                    <td>-443.1066</td>
+                    <td>Porsche Cayenne (Yıl: 2016)</td>
+            
+                    <td>89</td>
+                    <td>-325.2915</td>
+                    <td>Subaru Outback (Yıl: 2016)</td>
+            </tr><tr><td><strong>7</strong></td>
+                    <td>65</td>
+                    <td>54.6788</td>
+                    <td>Nissan Titan (Yıl: 2019)</td>
+            
+                    <td>67</td>
+                    <td>-1421.1461</td>
+                    <td>Ford Explorer (Yıl: 2022)</td>
+            
+                    <td>64</td>
+                    <td>-798.2874</td>
+                    <td>Dodge Durango (Yıl: 2021)</td>
+            
+                    <td>87</td>
+                    <td>-491.4080</td>
+                    <td>BMW X5 (Yıl: 2017)</td>
+            
+                    <td>54</td>
+                    <td>-577.1782</td>
+                    <td>Lexus IS (Yıl: 2017)</td>
+            </tr><tr><td><strong>8</strong></td>
+                    <td>64</td>
+                    <td>54.4479</td>
+                    <td>Dodge Durango (Yıl: 2021)</td>
+            
+                    <td>64</td>
+                    <td>-1497.8439</td>
+                    <td>Dodge Durango (Yıl: 2021)</td>
+            
+                    <td>98</td>
+                    <td>-937.6466</td>
+                    <td>Lexus ES (Yıl: 2018)</td>
+            
+                    <td>79</td>
+                    <td>-775.0860</td>
+                    <td>Cadillac Lyriq (Yıl: 2019)</td>
+            
+                    <td>72</td>
+                    <td>-730.9110</td>
+                    <td>BMW 3 Series (Yıl: 2014)</td>
+            </tr><tr><td><strong>9</strong></td>
+                    <td>96</td>
+                    <td>53.5236</td>
+                    <td>GMC Acadia (Yıl: 2013)</td>
+            
+                    <td>75</td>
+                    <td>-1571.6956</td>
+                    <td>Acura RDX (Yıl: 2016)</td>
+            
+                    <td>76</td>
+                    <td>-1114.5529</td>
+                    <td>Audi Q5 (Yıl: 2013)</td>
+            
+                    <td>71</td>
+                    <td>-950.0242</td>
+                    <td>Mercedes-Benz E-Class (Yıl: 2022)</td>
+            
+                    <td>82</td>
+                    <td>-815.7982</td>
+                    <td>Toyota Camry (Yıl: 2017)</td>
+            </tr><tr><td><strong>10</strong></td>
+                    <td>77</td>
+                    <td>53.4159</td>
+                    <td>Toyota Corolla (Yıl: 2017)</td>
+            
+                    <td>52</td>
+                    <td>-1704.8244</td>
+                    <td>Mazda Mazda3 (Yıl: 2019)</td>
+            
+                    <td>84</td>
+                    <td>-1460.6146</td>
+                    <td>Audi R8 (Yıl: 2013)</td>
+            
+                    <td>80</td>
+                    <td>-1096.6801</td>
+                    <td>Chevrolet Silverado (Yıl: 2018)</td>
+            
+                    <td>83</td>
+                    <td>-837.3496</td>
+                    <td>Chrysler 300 (Yıl: 2015)</td>
+            </tr><tr><td><strong>11</strong></td>
+                    <td>75</td>
+                    <td>52.7684</td>
+                    <td>Acura RDX (Yıl: 2016)</td>
+            
+                    <td>65</td>
+                    <td>-2480.6244</td>
+                    <td>Nissan Titan (Yıl: 2019)</td>
+            
+                    <td>65</td>
+                    <td>-1579.9640</td>
+                    <td>Nissan Titan (Yıl: 2019)</td>
+            
+                    <td>62</td>
+                    <td>-1110.9637</td>
+                    <td>Chrysler Pacifica (Yıl: 2017)</td>
+            
+                    <td>63</td>
+                    <td>-890.8937</td>
+                    <td>BMW 3 Series (Yıl: 2012)</td>
+            </tr><tr><td><strong>12</strong></td>
+                    <td>88</td>
+                    <td>52.2703</td>
+                    <td>Toyota Highlander (Yıl: 2016)</td>
+            
+                    <td>72</td>
+                    <td>-2488.6439</td>
+                    <td>BMW 3 Series (Yıl: 2014)</td>
+            
+                    <td>55</td>
+                    <td>-1628.4727</td>
+                    <td>Chrysler 300 (Yıl: 2010)</td>
+            
+                    <td>56</td>
+                    <td>-1121.0653</td>
+                    <td>Nissan Pathfinder (Yıl: 2020)</td>
+            
+                    <td>94</td>
+                    <td>-1035.4980</td>
+                    <td>Nissan Rogue (Yıl: 2018)</td>
+            </tr><tr><td><strong>13</strong></td>
+                    <td>92</td>
+                    <td>51.5713</td>
+                    <td>Lexus RX (Yıl: 2017)</td>
+            
+                    <td>57</td>
+                    <td>-2510.1956</td>
+                    <td>Porsche Macan (Yıl: 2011)</td>
+            
+                    <td>54</td>
+                    <td>-1663.5727</td>
+                    <td>Lexus IS (Yıl: 2017)</td>
+            
+                    <td>77</td>
+                    <td>-1136.0209</td>
+                    <td>Toyota Corolla (Yıl: 2017)</td>
+            
+                    <td>73</td>
+                    <td>-1190.9457</td>
+                    <td>Hyundai Tucson (Yıl: 2020)</td>
+            </tr><tr><td><strong>14</strong></td>
+                    <td>91</td>
+                    <td>51.2413</td>
+                    <td>Porsche Cayenne (Yıl: 2016)</td>
+            
+                    <td>83</td>
+                    <td>-2603.8544</td>
+                    <td>Chrysler 300 (Yıl: 2015)</td>
+            
+                    <td>72</td>
+                    <td>-1787.6610</td>
+                    <td>BMW 3 Series (Yıl: 2014)</td>
+            
+                    <td>57</td>
+                    <td>-1160.5862</td>
+                    <td>Porsche Macan (Yıl: 2011)</td>
+            
+                    <td>80</td>
+                    <td>-1393.2345</td>
+                    <td>Chevrolet Silverado (Yıl: 2018)</td>
+            </tr><tr><td><strong>15</strong></td>
+                    <td>80</td>
+                    <td>50.5262</td>
+                    <td>Chevrolet Silverado (Yıl: 2018)</td>
+            
+                    <td>86</td>
+                    <td>-2609.2739</td>
+                    <td>Ford F-150 (Yıl: 2019)</td>
+            
+                    <td>94</td>
+                    <td>-1881.9573</td>
+                    <td>Nissan Rogue (Yıl: 2018)</td>
+            
+                    <td>78</td>
+                    <td>-1338.1147</td>
+                    <td>Cadillac Lyriq (Yıl: 2018)</td>
+            
+                    <td>77</td>
+                    <td>-1473.5407</td>
+                    <td>Toyota Corolla (Yıl: 2017)</td>
+            </tr><tr><td><strong>16</strong></td>
+                    <td>78</td>
+                    <td>50.4111</td>
+                    <td>Cadillac Lyriq (Yıl: 2018)</td>
+            
+                    <td>77</td>
+                    <td>-2662.7844</td>
+                    <td>Toyota Corolla (Yıl: 2017)</td>
+            
+                    <td>62</td>
+                    <td>-2189.3471</td>
+                    <td>Chrysler Pacifica (Yıl: 2017)</td>
+            
+                    <td>66</td>
+                    <td>-1477.1650</td>
+                    <td>Volkswagen Jetta (Yıl: 2020)</td>
+            
+                    <td>81</td>
+                    <td>-1733.5377</td>
+                    <td>Toyota RAV4 (Yıl: 2017)</td>
+            </tr><tr><td><strong>17</strong></td>
+                    <td>69</td>
+                    <td>50.3762</td>
+                    <td>Acura TLX (Yıl: 2023)</td>
+            
+                    <td>80</td>
+                    <td>-2705.0939</td>
+                    <td>Chevrolet Silverado (Yıl: 2018)</td>
+            
+                    <td>96</td>
+                    <td>-2622.9226</td>
+                    <td>GMC Acadia (Yıl: 2013)</td>
+            
+                    <td>63</td>
+                    <td>-1487.6203</td>
+                    <td>BMW 3 Series (Yıl: 2012)</td>
+            
+                    <td>95</td>
+                    <td>-1764.3695</td>
+                    <td>Honda Accord (Yıl: 2016)</td>
+            </tr><tr><td><strong>18</strong></td>
+                    <td>62</td>
+                    <td>49.9609</td>
+                    <td>Chrysler Pacifica (Yıl: 2017)</td>
+            
+                    <td>54</td>
+                    <td>-2964.9661</td>
+                    <td>Lexus IS (Yıl: 2017)</td>
+            
+                    <td>73</td>
+                    <td>-2791.1397</td>
+                    <td>Hyundai Tucson (Yıl: 2020)</td>
+            
+                    <td>61</td>
+                    <td>-1629.5255</td>
+                    <td>Land Rover Defender (Yıl: 2018)</td>
+            
+                    <td>84</td>
+                    <td>-1846.7844</td>
+                    <td>Audi R8 (Yıl: 2013)</td>
+            </tr><tr><td><strong>19</strong></td>
+                    <td>60</td>
+                    <td>49.8646</td>
+                    <td>Hyundai Tucson (Yıl: 2010)</td>
+            
+                    <td>92</td>
+                    <td>-3386.1556</td>
+                    <td>Lexus RX (Yıl: 2017)</td>
+            
+                    <td>81</td>
+                    <td>-3057.5907</td>
+                    <td>Toyota RAV4 (Yıl: 2017)</td>
+            
+                    <td>76</td>
+                    <td>-1726.5509</td>
+                    <td>Audi Q5 (Yıl: 2013)</td>
+            
+                    <td>87</td>
+                    <td>-1894.1766</td>
+                    <td>BMW X5 (Yıl: 2017)</td>
+            </tr><tr><td><strong>20</strong></td>
+                    <td>72</td>
+                    <td>49.0427</td>
+                    <td>BMW 3 Series (Yıl: 2014)</td>
+            
+                    <td>82</td>
+                    <td>-3409.1744</td>
+                    <td>Toyota Camry (Yıl: 2017)</td>
+            
+                    <td>80</td>
+                    <td>-3069.2012</td>
+                    <td>Chevrolet Silverado (Yıl: 2018)</td>
+            
+                    <td>54</td>
+                    <td>-1752.4364</td>
+                    <td>Lexus IS (Yıl: 2017)</td>
+            
+                    <td>68</td>
+                    <td>-2066.8102</td>
+                    <td>Volkswagen Tiguan (Yıl: 2018)</td>
+            </tr>
+            </table>
+            
+            <h2>📈 Model Uyumu Analizi</h2>
+            <div class="summary-box">
+    
+                <h3>En Çok Modelde Görünen Araçlar (İlk 20'de)</h3>
+                <table>
+                    <tr>
+                        <th>Araç ID</th>
+                        <th>Kaç Modelde Göründü</th>
+                        <th>Hangi Modeller</th>
+                        <th>Araç Bilgisi</th>
+                        <th>Ortalama Skor</th>
+                    </tr>
+    
+                    <tr>
+                        <td><strong>68</strong></td>
+                        <td>5/5</td>
+                        <td>Malatya Merkezilik, Karar Ağacı, Rastgele Orman, Doğrusal Regresyon, XGBoost</td>
+                        <td>Volkswagen Tiguan (Yıl: 2018)</td>
+                        <td>-799.5355</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>54</strong></td>
+                        <td>5/5</td>
+                        <td>Malatya Merkezilik, Karar Ağacı, Rastgele Orman, Doğrusal Regresyon, XGBoost</td>
+                        <td>Lexus IS (Yıl: 2017)</td>
+                        <td>-1380.6487</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>77</strong></td>
+                        <td>5/5</td>
+                        <td>Malatya Merkezilik, Karar Ağacı, Rastgele Orman, Doğrusal Regresyon, XGBoost</td>
+                        <td>Toyota Corolla (Yıl: 2017)</td>
+                        <td>-1131.2625</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>80</strong></td>
+                        <td>5/5</td>
+                        <td>Malatya Merkezilik, Karar Ağacı, Rastgele Orman, Doğrusal Regresyon, XGBoost</td>
+                        <td>Chevrolet Silverado (Yıl: 2018)</td>
+                        <td>-1642.7367</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>82</strong></td>
+                        <td>4/5</td>
+                        <td>Malatya Merkezilik, Karar Ağacı, Rastgele Orman, XGBoost</td>
+                        <td>Toyota Camry (Yıl: 2017)</td>
+                        <td>-1178.0388</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>65</strong></td>
+                        <td>4/5</td>
+                        <td>Malatya Merkezilik, Karar Ağacı, Rastgele Orman, XGBoost</td>
+                        <td>Nissan Titan (Yıl: 2019)</td>
+                        <td>-1073.6665</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>64</strong></td>
+                        <td>4/5</td>
+                        <td>Malatya Merkezilik, Karar Ağacı, Rastgele Orman, XGBoost</td>
+                        <td>Dodge Durango (Yıl: 2021)</td>
+                        <td>-586.2920</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>72</strong></td>
+                        <td>4/5</td>
+                        <td>Malatya Merkezilik, Karar Ağacı, Rastgele Orman, XGBoost</td>
+                        <td>BMW 3 Series (Yıl: 2014)</td>
+                        <td>-1239.5433</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>87</strong></td>
+                        <td>4/5</td>
+                        <td>Karar Ağacı, Rastgele Orman, Doğrusal Regresyon, XGBoost</td>
+                        <td>BMW X5 (Yıl: 2017)</td>
+                        <td>-1043.5555</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>86</strong></td>
+                        <td>3/5</td>
+                        <td>Malatya Merkezilik, Karar Ağacı, Doğrusal Regresyon</td>
+                        <td>Ford F-150 (Yıl: 2019)</td>
+                        <td>-934.1978</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>81</strong></td>
+                        <td>3/5</td>
+                        <td>Malatya Merkezilik, Rastgele Orman, XGBoost</td>
+                        <td>Toyota RAV4 (Yıl: 2017)</td>
+                        <td>-1578.6131</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>96</strong></td>
+                        <td>3/5</td>
+                        <td>Malatya Merkezilik, Rastgele Orman, XGBoost</td>
+                        <td>GMC Acadia (Yıl: 2013)</td>
+                        <td>-960.2510</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>92</strong></td>
+                        <td>3/5</td>
+                        <td>Malatya Merkezilik, Karar Ağacı, Doğrusal Regresyon</td>
+                        <td>Lexus RX (Yıl: 2017)</td>
+                        <td>-1231.2421</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>78</strong></td>
+                        <td>3/5</td>
+                        <td>Malatya Merkezilik, Karar Ağacı, Doğrusal Regresyon</td>
+                        <td>Cadillac Lyriq (Yıl: 2018)</td>
+                        <td>-742.4066</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>62</strong></td>
+                        <td>3/5</td>
+                        <td>Malatya Merkezilik, Rastgele Orman, Doğrusal Regresyon</td>
+                        <td>Chrysler Pacifica (Yıl: 2017)</td>
+                        <td>-1083.4500</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>84</strong></td>
+                        <td>3/5</td>
+                        <td>Karar Ağacı, Rastgele Orman, XGBoost</td>
+                        <td>Audi R8 (Yıl: 2013)</td>
+                        <td>-1239.4211</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>83</strong></td>
+                        <td>3/5</td>
+                        <td>Karar Ağacı, Rastgele Orman, XGBoost</td>
+                        <td>Chrysler 300 (Yıl: 2015)</td>
+                        <td>-1364.5880</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>94</strong></td>
+                        <td>3/5</td>
+                        <td>Rastgele Orman, Doğrusal Regresyon, XGBoost</td>
+                        <td>Nissan Rogue (Yıl: 2018)</td>
+                        <td>-984.6791</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>75</strong></td>
+                        <td>2/5</td>
+                        <td>Malatya Merkezilik, Karar Ağacı</td>
+                        <td>Acura RDX (Yıl: 2016)</td>
+                        <td>-759.4636</td>
+                    </tr>
+        
+                    <tr>
+                        <td><strong>91</strong></td>
+                        <td>2/5</td>
+                        <td>Malatya Merkezilik, Doğrusal Regresyon</td>
+                        <td>Porsche Cayenne (Yıl: 2016)</td>
+                        <td>-195.9326</td>
+                    </tr>
+        
+                </table>
+            </div>
+    
+            <h2>📝 Açıklama</h2>
+            <div class="summary-box">
+                <p>
+                    Bu rapor, farklı makine öğrenmesi modellerinin çekirdek grup içindeki en merkezi araçları
+                    nasıl belirlediğini karşılaştırmaktadır. Her model, aynı çekirdek grup için analiz yapmış
+                    ve araçları merkezilik skorlarına göre sıralamıştır.
+                </p>
+                <p>
+                    <strong>Analiz Metrikleri:</strong>
+                </p>
+                <ul>
+                    <li><strong>1. Sıradaki Araç:</strong> Her modelin en merkezi bulduğu araç</li>
+                    <li><strong>İlk {top_n_table} Karşılaştırması:</strong> Her modelin ilk {top_n_table} sıradaki araçları</li>
+                    <li><strong>Model Uyumu:</strong> Hangi araçların birden fazla modelde üst sıralarda yer aldığı</li>
+                </ul>
+            </div>
+        </div>
+    </body>
+    </html>
+    

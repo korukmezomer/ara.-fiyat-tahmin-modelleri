@@ -1,0 +1,217 @@
+
+    <html>
+    <head>
+        <title>Doğrusal Regresyon (Linear Regression) Çekirdek Test Raporu</title>
+        <style>
+            body { font-family: Arial, sans-serif; background-color: #f4f4f4; margin: 20px; }
+            h1 { text-align: center; color: #333; }
+            h2 { color: #555; border-bottom: 2px solid #ccc; padding-bottom: 5px; }
+            h3 { color: #666; margin-top: 30px; }
+            .container { width: 90%; margin: auto; background-color: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+            table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+            th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+            th { background-color: #f0f0f0; }
+            tr:nth-child(even) { background-color: #f9f9f9; }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>Doğrusal Regresyon (Linear Regression) Çekirdek Test Raporu</h1>
+            <p><strong>Rapor Tarihi:</strong> 2025-12-21 16:32:02</p>
+            <p><strong>Çekirdek Boyutu:</strong> 20 araç (Bu araçlar kullanıcının baktığı ama ALMAYACAĞI araçlar - sadece referans)</p>
+            
+            <h2>Test Edilen 20 Aracın Model Tahmin Skorlarına Göre Sıralaması</h2>
+            <p>Çekirdek 20 araca eklendiğinde model tahmin doğruluğuna göre sıralama (en iyi tahmin edilen 20 araç gösteriliyor):</p>
+            <table>
+                <tr>
+                    <th>Sıra</th>
+                    <th>Test Edilen Araç ID</th>
+                    <th>Tahmin Skoru</th>
+                    <th>Araç Bilgisi</th>
+                </tr>
+    
+                <tr>
+                    <td>1</td>
+                    <td>22</td>
+                    <td>-2719.5948</td>
+                    <td>Ford Explorer (Yıl: 2019)</td>
+                </tr>
+        
+                <tr>
+                    <td>2</td>
+                    <td>39</td>
+                    <td>-8067.1519</td>
+                    <td>Jeep Grand Cherokee (Yıl: 2020)</td>
+                </tr>
+        
+                <tr>
+                    <td>3</td>
+                    <td>38</td>
+                    <td>-11403.1553</td>
+                    <td>Ram 1500 (Yıl: 2021)</td>
+                </tr>
+        
+                <tr>
+                    <td>4</td>
+                    <td>27</td>
+                    <td>-17289.8152</td>
+                    <td>Chevrolet Camaro (Yıl: 2019)</td>
+                </tr>
+        
+                <tr>
+                    <td>5</td>
+                    <td>24</td>
+                    <td>-17694.4891</td>
+                    <td>Ram 2500 (Yıl: 2019)</td>
+                </tr>
+        
+                <tr>
+                    <td>6</td>
+                    <td>25</td>
+                    <td>-18232.3279</td>
+                    <td>Acura MDX (Yıl: 2011)</td>
+                </tr>
+        
+                <tr>
+                    <td>7</td>
+                    <td>36</td>
+                    <td>-21655.6519</td>
+                    <td>Mazda Mazda3 (Yıl: 2014)</td>
+                </tr>
+        
+                <tr>
+                    <td>8</td>
+                    <td>30</td>
+                    <td>-24934.5956</td>
+                    <td>Ford Explorer (Yıl: 2013)</td>
+                </tr>
+        
+                <tr>
+                    <td>9</td>
+                    <td>26</td>
+                    <td>-31911.8224</td>
+                    <td>Ram 3500 (Yıl: 2024)</td>
+                </tr>
+        
+                <tr>
+                    <td>10</td>
+                    <td>33</td>
+                    <td>-32189.1883</td>
+                    <td>Audi R8 (Yıl: 2010)</td>
+                </tr>
+        
+                <tr>
+                    <td>11</td>
+                    <td>29</td>
+                    <td>-32439.7815</td>
+                    <td>Toyota Camry (Yıl: 2016)</td>
+                </tr>
+        
+                <tr>
+                    <td>12</td>
+                    <td>34</td>
+                    <td>-33167.0380</td>
+                    <td>Kia Forte (Yıl: 2020)</td>
+                </tr>
+        
+                <tr>
+                    <td>13</td>
+                    <td>32</td>
+                    <td>-35791.4232</td>
+                    <td>Land Rover Discovery (Yıl: 2020)</td>
+                </tr>
+        
+                <tr>
+                    <td>14</td>
+                    <td>21</td>
+                    <td>-39954.8146</td>
+                    <td>Chevrolet Camaro (Yıl: 2013)</td>
+                </tr>
+        
+                <tr>
+                    <td>15</td>
+                    <td>23</td>
+                    <td>-43286.9096</td>
+                    <td>Porsche 911 (Yıl: 2017)</td>
+                </tr>
+        
+                <tr>
+                    <td>16</td>
+                    <td>31</td>
+                    <td>-43330.6836</td>
+                    <td>Ford Mustang (Yıl: 2018)</td>
+                </tr>
+        
+                <tr>
+                    <td>17</td>
+                    <td>20</td>
+                    <td>-45689.8998</td>
+                    <td>Hyundai Sonata (Yıl: 2021)</td>
+                </tr>
+        
+                <tr>
+                    <td>18</td>
+                    <td>28</td>
+                    <td>-51470.7612</td>
+                    <td>Nissan Sentra (Yıl: 2021)</td>
+                </tr>
+        
+                <tr>
+                    <td>19</td>
+                    <td>37</td>
+                    <td>-53239.2929</td>
+                    <td>Tesla Model Y (Yıl: 2018)</td>
+                </tr>
+        
+                <tr>
+                    <td>20</td>
+                    <td>35</td>
+                    <td>-57374.8884</td>
+                    <td>Chevrolet Equinox (Yıl: 2018)</td>
+                </tr>
+        
+            </table>
+            
+            <h3>Model Açıklaması</h3>
+            <p>
+                Bu rapor, araç fiyat tahmini için Doğrusal Regresyon modeli kullanılarak oluşturulmuştur.
+                Doğrusal regresyon modeli, bağımsız değişkenler ve bağımlı değişkenler arasındaki
+                ilişkiyi belirleyerek iyi sonuçlar verir. Çekirdek grup içindeki her araç için,
+                diğer çekirdek araçları kullanarak model eğitilmiş ve her aracın tahmin doğruluğu
+                hesaplanmıştır.
+            </p>
+            
+            <h3>Tahmin Skoru Hesaplama Detayları</h3>
+            <p>
+                Her araç için tahmin skoru, modelin o aracın fiyatını ne kadar doğru tahmin edebildiğine göre hesaplanır:
+            </p>
+            <ol>
+                <li><strong>Model Eğitimi:</strong>
+                    <ul>
+                        <li>Her araç için, diğer çekirdek araçları kullanılarak bir Doğrusal Regresyon modeli eğitilir.</li>
+                        <li>Hedef araç eğitim verisinden çıkarılır (leave-one-out yaklaşımı).</li>
+                    </ul>
+                </li>
+                <li><strong>Fiyat Tahmini:</strong>
+                    <ul>
+                        <li>Eğitilen model kullanılarak hedef aracın fiyatı tahmin edilir.</li>
+                        <li>Gerçek fiyat ile tahmin edilen fiyat arasındaki mutlak hata hesaplanır.</li>
+                        <li>Formül: Tahmin_Hatası = |Gerçek_Fiyat - Tahmin_Edilen_Fiyat|</li>
+                    </ul>
+                </li>
+                <li><strong>Skor Hesaplama:</strong>
+                    <ul>
+                        <li>Düşük hata = yüksek skor (daha iyi tahmin edilen araçlar daha üstte)</li>
+                        <li>Skor = -Tahmin_Hatası (negatif hata: küçükten büyüğe sıralama için)</li>
+                        <li>En yüksek skorlu araçlar = En iyi tahmin edilen araçlar</li>
+                    </ul>
+                </li>
+            </ol>
+            <p>
+                <strong>Sıralama Mantığı:</strong> Araçlar tahmin doğruluğuna göre sıralanır. 
+                En iyi tahmin edilen araçlar (en düşük hata) en üstte, en kötü tahmin edilen araçlar (en yüksek hata) en altta yer alır.
+            </p>
+        </div>
+    </body>
+    </html>
+    
